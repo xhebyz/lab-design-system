@@ -1,4 +1,31 @@
-# seba.araos / LAB · extracción del sistema visual
+# LAB UI v0.1.0
+
+Monorepo pnpm con tres paquetes ESM con declaraciones TypeScript.
+
+| Paquete | Contenido |
+| --- | --- |
+| `@seba-araos/brand` | Firma, símbolo de cuatro celdas, fuentes locales y recursos originales de Sala Cuna |
+| `@seba-araos/tokens` | Temas claro, oscuro y de compatibilidad, JSON y adaptador Tailwind v4 |
+| `@seba-araos/ui` | `Button`, `Badge` y `Section` para React 18 y 19 |
+
+## Desarrollo
+
+Usa Node 24 y pnpm 10.32.1.
+
+```sh
+pnpm install --frozen-lockfile
+pnpm dev
+pnpm storybook
+pnpm typecheck
+pnpm test
+pnpm build
+pnpm exec playwright install chromium
+pnpm test:a11y
+```
+
+La demo se sirve en el puerto 5173 y Storybook en el 6006. Consulta [la guía de arquitectura y consumo](docs/arquitectura.md) para ver los contratos, la procedencia y el alcance de la validación.
+
+## Extracción original de Sala Cuna
 
 Este archivo documenta la identidad y los patrones encontrados en Sala Cuna Abierta. El ZIP conserva las copias y su procedencia. Los cambios futuros de marca están aislados.
 

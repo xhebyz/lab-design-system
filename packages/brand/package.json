@@ -1,0 +1,39 @@
+{
+  "name": "@seba-araos/brand",
+  "version": "0.1.0",
+  "type": "module",
+  "files": [
+    "dist",
+    "styles.css",
+    "fonts.css",
+    "lab-mark.svg",
+    "sala-cuna/favicon.svg",
+    "sala-cuna/social.png"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./styles.css",
+    "./fonts.css": "./fonts.css",
+    "./lab-mark.svg": "./lab-mark.svg",
+    "./sala-cuna/favicon.svg": "./sala-cuna/favicon.svg",
+    "./sala-cuna/social.png": "./sala-cuna/social.png"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.0",
+    "@fontsource-variable/space-grotesk": "^5.2.0",
+    "@fontsource-variable/jetbrains-mono": "^5.2.0"
+  }
+}

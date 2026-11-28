@@ -1,0 +1,79 @@
+[data-brand="lab"] {
+  --lab-color-white: #FFFFFF;
+  --lab-color-charcoal: #101010;
+  --lab-color-electric-lime: #C6FF00;
+  --lab-color-compat-lime: #C5FA43;
+  --lab-color-neutral: #737373;
+  --lab-color-surface: #F2F2F2;
+  --lab-color-critical: #E53935;
+  --lab-color-light-muted: #555555;
+  --lab-color-light-border: #D0D0D0;
+  --lab-color-dark-surface: #202020;
+  --lab-color-dark-muted: #BDBDBD;
+  --lab-color-dark-border: #484848;
+  --lab-color-dark-control: #8C8C8C;
+  --lab-color-compat-background: #101210;
+  --lab-color-compat-surface: #191D18;
+  --lab-color-compat-ink: #F5F5F0;
+  --lab-color-compat-muted: #A3ADA0;
+  --lab-color-compat-border: #30382C;
+  --lab-color-compat-control: #84947E;
+  --lab-color-light-positive: #345600;
+  --lab-color-light-warning: #805000;
+  --lab-color-dark-warning: #E9B872;
+  --lab-font-heading: 'Space Grotesk Variable', system-ui, sans-serif;
+  --lab-font-body: 'Inter Variable', system-ui, sans-serif;
+  --lab-font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+  --lab-control-size: 44px;
+  --lab-focus-width: 2px;
+  --lab-focus-offset: 4px;
+}
+
+[data-brand="lab"],
+[data-brand="lab"][data-theme="light"] {
+  color-scheme: light;
+  --lab-background: var(--lab-color-white);
+  --lab-surface: var(--lab-color-surface);
+  --lab-ink: var(--lab-color-charcoal);
+  --lab-muted: var(--lab-color-light-muted);
+  --lab-border: var(--lab-color-light-border);
+  --lab-control-border: var(--lab-color-neutral);
+  --lab-accent: var(--lab-color-electric-lime);
+  --lab-on-accent: var(--lab-color-charcoal);
+  --lab-focus: var(--lab-color-charcoal);
+  --lab-mark-color: var(--lab-color-charcoal);
+  --lab-positive: var(--lab-color-light-positive);
+  --lab-warning: var(--lab-color-light-warning);
+}
+
+[data-brand="lab"][data-theme="dark"] {
+  color-scheme: dark;
+  --lab-background: var(--lab-color-charcoal);
+  --lab-surface: var(--lab-color-dark-surface);
+  --lab-ink: var(--lab-color-white);
+  --lab-muted: var(--lab-color-dark-muted);
+  --lab-border: var(--lab-color-dark-border);
+  --lab-control-border: var(--lab-color-dark-control);
+  --lab-accent: var(--lab-color-electric-lime);
+  --lab-on-accent: var(--lab-color-charcoal);
+  --lab-focus: var(--lab-color-electric-lime);
+  --lab-mark-color: var(--lab-color-electric-lime);
+  --lab-positive: var(--lab-color-electric-lime);
+  --lab-warning: var(--lab-color-dark-warning);
+}
+
+[data-brand="lab"][data-theme="compat"] {
+  color-scheme: dark;
+  --lab-background: var(--lab-color-compat-background);
+  --lab-surface: var(--lab-color-compat-surface);
+  --lab-ink: var(--lab-color-compat-ink);
+  --lab-muted: var(--lab-color-compat-muted);
+  --lab-border: var(--lab-color-compat-border);
+  --lab-control-border: var(--lab-color-compat-control);
+  --lab-accent: var(--lab-color-compat-lime);
+  --lab-on-accent: var(--lab-color-compat-background);
+  --lab-focus: var(--lab-color-compat-lime);
+  --lab-mark-color: var(--lab-color-compat-lime);
+  --lab-positive: var(--lab-color-compat-lime);
+  --lab-warning: var(--lab-color-dark-warning);
+}

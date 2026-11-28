@@ -1,0 +1,30 @@
+{
+  "name": "@seba-araos/tokens",
+  "version": "0.1.0",
+  "type": "module",
+  "files": [
+    "dist",
+    "styles.css",
+    "tailwind.css",
+    "tokens.json"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./styles.css",
+    "./tailwind.css": "./tailwind.css",
+    "./tokens.json": "./tokens.json"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

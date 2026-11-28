@@ -1,14 +1,35 @@
 {
   "name": "lab-design-system",
-  "version": "1.0.0",
-  "description": "",
-  "main": "dist/index.js",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.32.1",
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  },
   "scripts": {
-    "build": "tsc"
+    "build:packages": "pnpm --filter \"./packages/*\" -r build",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm build:packages && pnpm -r typecheck && tsc -p tests/tsconfig.json",
+    "test": "pnpm build:packages && node --test tests/*.test.mjs",
+    "test:a11y": "pnpm build:packages && playwright test",
+    "dev": "pnpm build:packages && pnpm --filter @lab/demo dev",
+    "storybook": "pnpm build:packages && pnpm --filter @lab/storybook dev",
+    "changeset": "changeset"
   },
-  "dependencies": {},
   "devDependencies": {
-    "typescript": "^6.0.3"
+    "@axe-core/playwright": "^4.10.2",
+    "@changesets/cli": "^2.29.8",
+    "@playwright/test": "1.58.2",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.9.3"
   },
-  "private": true
+  "dependencies": {
+    "@seba-araos/brand": "workspace:*",
+    "@seba-araos/tokens": "workspace:*",
+    "@seba-araos/ui": "workspace:*"
+  }
 }
