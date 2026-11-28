@@ -47,3 +47,47 @@ El paquete presenta valores entregados por el consumidor. El cálculo, la selecc
 Cloudflare Pages puede seguir compilando desde la raíz con `pnpm build-storybook` y sirviendo `apps/storybook/storybook-static`. El mismo artefacto contiene la portada, el manager, las historias, la documentación automática y sus recursos locales. Las rutas conservan los parámetros de Storybook, incluidos los enlaces existentes a `lab-ui-primitivas`. No se requiere un servidor de aplicación.
 
 `pnpm check` valida el workspace y genera el catálogo. `pnpm test:a11y` sirve ese artefacto localmente y cubre los 12 componentes con axe en claro a 320 px y oscuro a 1200 px. También verifica apertura por teclado, foco, MathML, filtrado, descargas y navegación. Las pruebas usan Chromium y la versión de React de las aplicaciones. Siguen pendientes pruebas manuales con lectores de pantalla y una matriz de navegadores.
+
+## Salud Territorial
+
+La historia **LAB → Salud Territorial → Explorar** reúne filtros, cifras, gráfico, tabla accesible, procedencia, metodología y descargas. Trabaja con datos explícitamente ficticios. Los filtros de territorio y período alimentan una sola selección de filas. «Restablecer filtros» recupera junio de 2026 y todos los territorios en la historia principal.
+
+- **Carga** y **Error** simulan la solicitud y permiten completarla o reintentar con un botón.
+- **Vacío** abre julio de 2026, sin registros. **Rezago** abre abril de 2026, con fecha de corte del 30 de abril.
+- El indicador usa **completadas ÷ programadas × 100**. La tasa conjunta pondera por el denominador y requiere que todas las filas seleccionadas permitan calcularla. Cada período muestra su fecha de corte y procedencia. Las descargas se habilitan cuando hay filas.
+
+### Contrato de descarga
+
+Las historias publicadas **Datos → DownloadData → Csv / Json** conservan sus nombres y formatos originales. En esas muestras, `cobertura_pct` y `coverage` representan porcentajes en escala de 0 a 100. La página Salud Territorial produce archivos `salud-territorial-ficticia-AAAA-MM-TERRITORIO.csv` y `.json`. Ambos están codificados en UTF-8 sin BOM. El CSV usa comas, finales de línea CRLF y punto decimal.
+
+| CSV | JSON | Significado |
+| --- | --- | --- |
+| `id`, `territorio_ficticio` | `territorios[].id`, `territorios[].name` | Identificador y nombre del territorio |
+| `atenciones`, `programadas` | `territorios[].visits`, `territorios[].scheduled` | Numerador y denominador |
+| `cobertura_pct`, `estado` | `territorios[].coverage`, `territorios[].status` | Tasa en escala de 0 a 100 y estado de la fila |
+| `unidad`, `periodo`, `fecha_corte`, `fuente`, `ficticio` | Campos del mismo nombre en la raíz | Unidad `%`, mes ISO, fecha ISO de corte, procedencia y marca de ficción. El CSV repite esos metadatos por fila. |
+
+| Estado | Conteos y tasa |
+| --- | --- |
+| `observed` | Conteos y tasa numéricos. Una tasa de `0` indica cero atenciones completadas sobre un denominador positivo. |
+| `missing` | Conteos y tasa ausentes en el corte. |
+| `zero_denominator` | Ambos conteos son `0` y la tasa es indefinida. |
+| `suppressed` | Conteos y tasa reservados. |
+
+Un valor ausente, indefinido o reservado se escribe como celda vacía en CSV y `null` en JSON. El campo de estado conserva la distinción.
+
+### Identidad compartida
+
+La historia **LAB → Identidad → Salud Territorial** muestra la firma de cuatro celdas con giro de −9°, una acción primaria, un enlace subrayado y una superficie en cada tema. Space Grotesk estructura titulares, Inter sostiene el texto de lectura y JetBrains Mono distingue cifras y metadatos.
+
+| Rol LAB | Claro | Oscuro |
+| --- | --- | --- |
+| Fondo y tinta | Blanco puro `#FFFFFF` con carbón `#101010` | Carbón `#101010` con blanco puro `#FFFFFF` |
+| Superficie de lectura | `#F2F2F2` con texto carbón | `#202020` con texto blanco |
+| Acción primaria | Lima eléctrico `#C6FF00`, texto y borde carbón | Lima eléctrico `#C6FF00` con texto carbón |
+| Enlace y foco | Enlace carbón subrayado, foco carbón | Enlace blanco subrayado, foco lima eléctrico |
+| Barras de cobertura | Relleno lima con límite carbón ante la pista | Relleno y límite lima ante la pista carbón suave |
+
+Sala Cuna conserva su favicon e imagen social como recursos de producto. El tema de compatibilidad usa su lima `#C5FA43` y sus fondos `#101210` y `#191D18`. Los neutros de LAB y el lima eléctrico identifican Salud Territorial.
+
+Las comprobaciones automatizadas usan Chromium y axe. Incluyen contraste calculado sobre CSS renderizado, navegación por teclado y escritura y lectura de descargas en disco. La experiencia con lectores de pantalla se verifica por separado en una sesión manual.
