@@ -1,0 +1,134 @@
+[
+  {
+    "id": "bcn",
+    "name": "Código del Trabajo · artículo 203",
+    "institution": "Biblioteca del Congreso Nacional",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=207436",
+    "published": "2003-01-16",
+    "updated": null,
+    "type": "Dato oficial",
+    "status": "Consultado",
+    "note": "Norma de referencia para la comparación con el régimen anterior."
+  },
+  {
+    "id": "camara",
+    "name": "Boletín 14.782-13 · historial legislativo",
+    "institution": "Cámara de Diputadas y Diputados",
+    "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=14782-13&prmID=15274",
+    "published": null,
+    "updated": "2026-11-26",
+    "type": "Dato oficial",
+    "status": "Consultado",
+    "note": "La ficha registra el despacho al Ejecutivo. Por sí sola no acredita la publicación en el Diario Oficial."
+  },
+  {
+    "id": "oficio",
+    "name": "Oficio de ley al Ejecutivo",
+    "institution": "Congreso Nacional · ficha de la Cámara",
+    "url": "https://www.camara.cl/verDoc.aspx?prmID=37552&prmTIPO=OFICIOPLEY",
+    "published": "2026-11-26",
+    "updated": null,
+    "type": "Dato oficial",
+    "status": "Enlace en ficha oficial",
+    "note": "Documento despachado al Ejecutivo, en formato Word. La publicación de la ley y su vigencia son hitos separados."
+  },
+  {
+    "id": "senado",
+    "name": "Despacho del proyecto de Sala Cuna Universal",
+    "institution": "Senado · TV Senado",
+    "url": "https://tv.senado.cl/tvsenado/programas/noticias-y-actualidad/punto-de-prensa/senado-informa-despachan-ley-sala-cuna-universal/2026-11-25/200705.html",
+    "published": "2026-11-25",
+    "updated": null,
+    "type": "Dato oficial",
+    "status": "Consultado",
+    "note": "Registro del despacho en tercer trámite en el Senado."
+  },
+  {
+    "id": "hacienda",
+    "name": "Informe de la Comisión de Hacienda",
+    "institution": "Cámara de Diputadas y Diputados",
+    "url": "https://www.camara.cl/verDoc.aspx?prmID=80283&prmTipo=DOCUMENTO_COMISIONINFORME",
+    "published": "2026-11-17",
+    "updated": null,
+    "type": "Dato oficial",
+    "status": "Consultado",
+    "note": "El artículo 21 del informe respalda los porcentajes y el techo del suplemento mensual. Incluye reglas adicionales para matrícula y elegibilidad."
+  },
+  {
+    "id": "mintrab",
+    "name": "Sala Cuna Universal · proyecto despachado",
+    "institution": "Ministerio del Trabajo y Previsión Social",
+    "url": "https://www.mintrab.gob.cl/sala-cuna-universal/",
+    "published": null,
+    "updated": null,
+    "type": "Dato oficial",
+    "status": "Consultado",
+    "note": "Resumen ministerial tras el despacho: etapas de acceso, aporte regional por definir y tramos del suplemento."
+  },
+  {
+    "id": "tope",
+    "name": "Anuncio de una modificación al copago",
+    "institution": "Ministerio del Trabajo y Previsión Social",
+    "url": "https://www.mintrab.gob.cl/sala-de-la-camara-de-diputados-aprueba-proyecto-de-sala-cuna-universal-y-avanza-a-tercer-tramite-al-senado/",
+    "published": "2026-11-18",
+    "updated": null,
+    "type": "Dato oficial",
+    "status": "Anuncio consultado",
+    "note": "Registra el compromiso del Ejecutivo de proponer un tope de 20%. El anuncio no define la base que utiliza esta simulación."
+  },
+  {
+    "id": "dipres",
+    "name": "Informe de Finanzas Públicas · primer trimestre 2026",
+    "institution": "Dirección de Presupuestos",
+    "url": "https://www.dipres.gob.cl/598/articles-413367_Informe_PDF.pdf",
+    "published": null,
+    "updated": null,
+    "type": "Estimación",
+    "status": "Monto pendiente de verificación",
+    "note": "El informe registra antecedentes fiscales del boletín. Falta comprobar documentalmente que corresponda a la referencia de $376.000 usada en esta simulación."
+  },
+  {
+    "id": "sdep",
+    "name": "Caracterización de Educación Parvularia 2024",
+    "institution": "Subsecretaría de Educación Parvularia",
+    "url": "https://parvularia.mineduc.cl/wp-content/uploads/2025/02/Informe-de-Caracterizacion-Educacion-Parvularia-2024.pdf",
+    "published": null,
+    "updated": null,
+    "type": "Dato oficial",
+    "status": "Consultado",
+    "note": "Tabla 16: cobertura de sala cuna de 18,5% en 2024, calculada con matrícula y población proyectada."
+  },
+  {
+    "id": "pluxee",
+    "name": "Radiografía de salas cuna · proyección 2027",
+    "institution": "Pluxee Chile",
+    "url": "https://www.pluxee.cl/",
+    "published": null,
+    "updated": null,
+    "type": "Proyección",
+    "status": "Estudio primario pendiente",
+    "note": "Enlace institucional. El valor nacional proviene de la referencia atribuida a Pluxee. Falta incorporar el documento primario y su metodología."
+  },
+  {
+    "id": "edenred",
+    "name": "Estudio de precios Sala Cuna 2026",
+    "institution": "Edenred Chile",
+    "url": "https://beneficio.edenred.cl/sala-cuna/",
+    "published": null,
+    "updated": null,
+    "type": "Estudio de mercado",
+    "status": "Página consultada",
+    "note": "La empresa ofrece su estudio 2026. La procedencia de la serie territorial inicial sigue pendiente."
+  },
+  {
+    "id": "cut",
+    "name": "Códigos Únicos Territoriales",
+    "institution": "Subsecretaría de Desarrollo Regional y Administrativo",
+    "url": "https://www.subdere.gov.cl/documentacion/c%C3%B3digos-%C3%BAnicos-territoriales-actualizados-al-06-de-septiembre-2018",
+    "published": null,
+    "updated": "2020-07-22",
+    "type": "Dato oficial",
+    "status": "Dataset importado",
+    "note": "Planilla CUT 2018: 16 regiones, 56 provincias y 346 comunas."
+  }
+]

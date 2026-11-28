@@ -1,0 +1,399 @@
+{
+  "revision": "287203a8c68689519d660da87d6cfe9212bb1877",
+  "brandProvenance": {
+    "labOriginal": {
+      "status": "no localizado en el árbol ni en el historial disponible",
+      "originalPath": null,
+      "exportPath": null,
+      "package": "@seba-araos/brand"
+    },
+    "observed": [
+      "assets/favicon.svg",
+      "assets/social.png",
+      "components/components/layout/Header.tsx",
+      "components/components/layout/Hero.tsx",
+      "components/styles/index.css"
+    ]
+  },
+  "assets": [
+    {
+      "originalPath": "public/favicon.svg",
+      "exportPath": "assets/favicon.svg",
+      "sha256": "e894ab027d6d0a14177e83d2c29eefbd1bc1cde90682a28d51eec041fcf76fdf",
+      "description": "Favicon de Sala Cuna Abierta. Cuatro celdas sobre fondo oscuro.",
+      "package": "@seba-araos/brand",
+      "classification": "original de Sala Cuna Abierta"
+    },
+    {
+      "originalPath": "public/social.png",
+      "exportPath": "assets/social.png",
+      "sha256": "bb0dfea0d0fcdc74eb68cfe85e8b1c83413b892afbbc97583bedfaaad0fc8bf1",
+      "description": "Imagen Open Graph y Twitter de Sala Cuna Abierta, 1200 × 630 px.",
+      "package": "@seba-araos/brand",
+      "classification": "original de Sala Cuna Abierta"
+    }
+  ],
+  "files": [
+    {
+      "originalPath": "src/components/layout/Header.tsx",
+      "exportPath": "components/components/layout/Header.tsx",
+      "sha256": "d8dc8adf2fc7ca1213ac869f779fa6c51e2eac1b7956b6b3c3ddccc0a04febf3",
+      "entries": [
+        {
+          "name": "Brand",
+          "package": "@seba-araos/brand",
+          "recommendation": "adaptar nombre y destino del enlace, conservar el motivo de cuadrícula como referencia de Sala Cuna"
+        },
+        {
+          "name": "Header",
+          "package": "@seba-araos/ui",
+          "recommendation": "adaptar navegación por anclas, nombre, preferencia persistida y compartir"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/components/layout/Hero.tsx",
+      "exportPath": "components/components/layout/Hero.tsx",
+      "sha256": "d2f224880a0bc9d786e1ac45f8798d15da5e676e9b9f95ded2564b79205f3634",
+      "entries": [
+        {
+          "name": "Hero",
+          "package": "@seba-araos/civic",
+          "recommendation": "referencia; separar narración y métricas editoriales de parámetros legislativos"
+        },
+        {
+          "name": "Cuadrícula blueprint",
+          "package": "@seba-araos/brand",
+          "recommendation": "referencia visual decorativa propia de Sala Cuna, dibujada en JSX y CSS"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/components/shared/Section.tsx",
+      "exportPath": "components/components/shared/Section.tsx",
+      "sha256": "77a162d634cbc5f24977ec51d5d08dda21711306f1de3afe287671990a2b9f66",
+      "entries": [
+        {
+          "name": "Section",
+          "package": "@seba-araos/ui",
+          "recommendation": "candidato directo con CSS; requiere identificadores únicos"
+        },
+        {
+          "name": "Badge",
+          "package": "@seba-araos/ui",
+          "recommendation": "candidato directo con CSS; conservar etiquetas con significado visible"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/components/ui/button.tsx",
+      "exportPath": "components/components/ui/button.tsx",
+      "sha256": "40a8ec452b6c5854c5a6f1382e6775d63d1efc2c3f43820c4ad01577a600fe26",
+      "entries": [
+        {
+          "name": "Button",
+          "package": "@seba-araos/ui",
+          "recommendation": "candidato directo; variants y composición Radix Slot"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/components/charts/Bars.tsx",
+      "exportPath": "components/components/charts/Bars.tsx",
+      "sha256": "e1b931223f6b5941b217b052672e4342afe92de01c4ef971408fba10370bd7c7",
+      "entries": [
+        {
+          "name": "Bars",
+          "package": "@seba-araos/charts",
+          "recommendation": "adaptar moneda, nombre de serie, etiquetas y tamaño del eje"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/components/charts/Distribution.tsx",
+      "exportPath": "components/components/charts/Distribution.tsx",
+      "sha256": "a90b57121c0380aa5f6e6178e093e73d512548481cfc57c2a8a78d5cbcd4189d",
+      "entries": [
+        {
+          "name": "Distribution",
+          "package": "@seba-araos/charts",
+          "recommendation": "adaptar contrato; depende del tipo de resultado y texto de Sala Cuna"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/features/algorithm/Algorithm.tsx",
+      "exportPath": "components/features/algorithm/Algorithm.tsx",
+      "sha256": "00b578699ff080e0705525f9fc64677fead04c3c84bb1ffcfc8e08c7541ad26a",
+      "entries": [
+        {
+          "name": "Formula",
+          "package": "@seba-araos/math",
+          "recommendation": "referencia interna; extraer un renderer KaTeX con política de entrada"
+        },
+        {
+          "name": "Curves",
+          "package": "@seba-araos/charts",
+          "recommendation": "referencia interna; separar generación de series, ejes y tabla accesible"
+        },
+        {
+          "name": "Algorithm",
+          "package": "@seba-araos/civic",
+          "recommendation": "referencia de explicación pública paso a paso"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/features/simulator/Simulator.tsx",
+      "exportPath": "components/features/simulator/Simulator.tsx",
+      "sha256": "54811377bd675f7cb51fe23cb340f0e15614ebac37d3835003ab96e578c29b76",
+      "entries": [
+        {
+          "name": "Simulator",
+          "package": "@seba-araos/civic",
+          "recommendation": "patrón de formulario y actualización; altamente acoplado a Sala Cuna"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/features/scenarios/Scenarios.tsx",
+      "exportPath": "components/features/scenarios/Scenarios.tsx",
+      "sha256": "591c407ac29f243ee8fe0905c2b986bc5ccac33a9e2e5b3a709b65db6a9df9e0",
+      "entries": [
+        {
+          "name": "Scenarios",
+          "package": "@seba-araos/civic",
+          "recommendation": "referencia para el patrón comparativo y estado normativo"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/features/sources/Sources.tsx",
+      "exportPath": "components/features/sources/Sources.tsx",
+      "sha256": "fbc53e101d0426d4414b7d0e1fa5d003d6be341f9eb5ffeb194f6293e67dcade",
+      "entries": [
+        {
+          "name": "Sources",
+          "package": "@seba-araos/civic",
+          "recommendation": "referencia de catálogo de procedencia y verificación"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/features/territorial-data/Territorial.tsx",
+      "exportPath": "components/features/territorial-data/Territorial.tsx",
+      "sha256": "ce68839842c31892cba60f145fa8357e77d7cf7fdc76a5b69d8f0b696b48b5da",
+      "entries": [
+        {
+          "name": "Territorial",
+          "package": "@seba-araos/civic",
+          "recommendation": "referencia de explorador y exportación local"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/features/legislation/Legislation.tsx",
+      "exportPath": "components/features/legislation/Legislation.tsx",
+      "sha256": "d359cbcecbb100f74833e4501f4572959b2b3d6ccf934d81f8c7a1dea0bd3984",
+      "entries": [
+        {
+          "name": "Legislation",
+          "package": "@seba-araos/civic",
+          "recommendation": "referencia para cronología y comparativa con datos propios del boletín"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/lib/format.ts",
+      "exportPath": "components/lib/format.ts",
+      "sha256": "d0428d4ba2e49b23ce06f91d963518d20b9065e233ed29018c617e40823cde46",
+      "entries": [
+        {
+          "name": "Formateadores Intl",
+          "package": "@seba-araos/civic",
+          "recommendation": "generalizar locale, moneda y texto de ausencia"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/lib/utils.ts",
+      "exportPath": "components/lib/utils.ts",
+      "sha256": "352c1b01069ec8a78b65062328bb86fbbfa223c0b0344d6149f30717c42c48fb",
+      "entries": [
+        {
+          "name": "cn",
+          "package": "@seba-araos/ui",
+          "recommendation": "apoyo directo al botón"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/domain/calculator/model.ts",
+      "exportPath": "components/domain/calculator/model.ts",
+      "sha256": "41f5c75a1c6c73c3a6da6d3836473156e2a84ece7314fb14286269ad5f5f4421",
+      "entries": [
+        {
+          "name": "calculate / compareScenario",
+          "package": "@seba-araos/civic",
+          "recommendation": "solo soporte de la copia; mantener reglas y parámetros en Sala Cuna"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/styles/index.css",
+      "exportPath": "components/styles/index.css",
+      "sha256": "ac5c335ce549543be180379dd6def28353cb955cd77fb67c0334487dd7bfab7f",
+      "entries": [
+        {
+          "name": "Hoja CSS original",
+          "package": "@seba-araos/tokens",
+          "recommendation": "referencia y soporte exacto de la copia; dividir base, UI y estilos del producto en migración"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/data/communes.json",
+      "exportPath": "components/data/communes.json",
+      "sha256": "545738e0b23f80baba7b430c007d098ac6456355f58b96b8965eb5ed42682fa8",
+      "entries": [
+        {
+          "name": "communes",
+          "package": "@seba-araos/civic",
+          "recommendation": "soporte original de la copia; mantener datos y reglas del producto en Sala Cuna"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/data/legal-parameters.json",
+      "exportPath": "components/data/legal-parameters.json",
+      "sha256": "aac10fb4114b626dafe4bc6d95360d63e99ff723630b5c416bb0482d0fa6e3e5",
+      "entries": [
+        {
+          "name": "legal-parameters",
+          "package": "@seba-araos/civic",
+          "recommendation": "soporte original de la copia; mantener datos y reglas del producto en Sala Cuna"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/data/market-prices.json",
+      "exportPath": "components/data/market-prices.json",
+      "sha256": "8910e72a42a398d7ce61bcde535b43509a223a0547fcd3151f1494f82df4e432",
+      "entries": [
+        {
+          "name": "market-prices",
+          "package": "@seba-araos/civic",
+          "recommendation": "soporte original de la copia; mantener datos y reglas del producto en Sala Cuna"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/data/regional-contributions.json",
+      "exportPath": "components/data/regional-contributions.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "entries": [
+        {
+          "name": "regional-contributions",
+          "package": "@seba-araos/civic",
+          "recommendation": "soporte original de la copia; mantener datos y reglas del producto en Sala Cuna"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/data/regions.json",
+      "exportPath": "components/data/regions.json",
+      "sha256": "e4bf02fe81b5372006d23d4c1c7b4ba42765a9215a630f3db4ab9c6e4ad515d5",
+      "entries": [
+        {
+          "name": "regions",
+          "package": "@seba-araos/civic",
+          "recommendation": "soporte original de la copia; mantener datos y reglas del producto en Sala Cuna"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/data/sources.json",
+      "exportPath": "components/data/sources.json",
+      "sha256": "0523579c8aaa2251f5e8547f79930a69def33428ffcabb72c5990f362b7380d9",
+      "entries": [
+        {
+          "name": "sources",
+          "package": "@seba-araos/civic",
+          "recommendation": "soporte original de la copia; mantener datos y reglas del producto en Sala Cuna"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/schemas/datasets.ts",
+      "exportPath": "components/schemas/datasets.ts",
+      "sha256": "3ca14f369fa000d0b550d183bcdbc5bedc4a264e855cb23fce5e2e88865b42ff",
+      "entries": [
+        {
+          "name": "datasets",
+          "package": "@seba-araos/civic",
+          "recommendation": "soporte original de la copia; mantener datos y reglas del producto en Sala Cuna"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/domain/geography/territories.ts",
+      "exportPath": "components/domain/geography/territories.ts",
+      "sha256": "375b5e4fb60dfb2635d20f23f6a6c4e22343aaf37d13bba02aee736560b39f12",
+      "entries": [
+        {
+          "name": "territories",
+          "package": "@seba-araos/civic",
+          "recommendation": "soporte original de la copia; mantener datos y reglas del producto en Sala Cuna"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/domain/legislation/sources.ts",
+      "exportPath": "components/domain/legislation/sources.ts",
+      "sha256": "3d0f7e0b3875224f5942d4bd6c5b00d5acf9eeebcaf97187f556422537c234c7",
+      "entries": [
+        {
+          "name": "sources",
+          "package": "@seba-araos/civic",
+          "recommendation": "soporte original de la copia; mantener datos y reglas del producto en Sala Cuna"
+        }
+      ]
+    },
+    {
+      "originalPath": "src/features/simulator/state.ts",
+      "exportPath": "components/features/simulator/state.ts",
+      "sha256": "4d787acd8f59438230c87638e7e5f0f217b4acf89a39245212c79d45b4639713",
+      "entries": [
+        {
+          "name": "Estado y enlace local de simulación",
+          "package": "@seba-araos/civic",
+          "recommendation": "referencia; mantener parámetros y topología URL propios del producto"
+        }
+      ]
+    }
+  ],
+  "tokens": {
+    "originalPath": "src/styles/index.css",
+    "exportPaths": [
+      "tokens.css",
+      "tokens.json"
+    ],
+    "package": "@seba-araos/tokens"
+  },
+  "reviewedContext": [
+    "src/app/App.tsx",
+    "src/app/main.tsx",
+    "index.html",
+    "src/tests/",
+    "vite.config.ts",
+    "components.json",
+    "package.json",
+    "pnpm-lock.yaml",
+    "tsconfig.json",
+    "eslint.config.js",
+    "public/_headers",
+    "public/_redirects",
+    "scripts/import-cut.py",
+    "README.md"
+  ]
+}

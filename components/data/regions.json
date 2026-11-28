@@ -1,0 +1,322 @@
+[
+  {
+    "code": "01",
+    "name": "Tarapacá",
+    "provinces": [
+      {
+        "code": "011",
+        "name": "Iquique"
+      },
+      {
+        "code": "014",
+        "name": "Tamarugal"
+      }
+    ]
+  },
+  {
+    "code": "02",
+    "name": "Antofagasta",
+    "provinces": [
+      {
+        "code": "021",
+        "name": "Antofagasta"
+      },
+      {
+        "code": "022",
+        "name": "El Loa"
+      },
+      {
+        "code": "023",
+        "name": "Tocopilla"
+      }
+    ]
+  },
+  {
+    "code": "03",
+    "name": "Atacama",
+    "provinces": [
+      {
+        "code": "031",
+        "name": "Copiapó"
+      },
+      {
+        "code": "032",
+        "name": "Chañaral"
+      },
+      {
+        "code": "033",
+        "name": "Huasco"
+      }
+    ]
+  },
+  {
+    "code": "04",
+    "name": "Coquimbo",
+    "provinces": [
+      {
+        "code": "041",
+        "name": "Elqui"
+      },
+      {
+        "code": "042",
+        "name": "Choapa"
+      },
+      {
+        "code": "043",
+        "name": "Limarí"
+      }
+    ]
+  },
+  {
+    "code": "05",
+    "name": "Valparaíso",
+    "provinces": [
+      {
+        "code": "051",
+        "name": "Valparaíso"
+      },
+      {
+        "code": "052",
+        "name": "Isla de Pascua"
+      },
+      {
+        "code": "053",
+        "name": "Los Andes"
+      },
+      {
+        "code": "054",
+        "name": "Petorca"
+      },
+      {
+        "code": "055",
+        "name": "Quillota"
+      },
+      {
+        "code": "056",
+        "name": "San Antonio"
+      },
+      {
+        "code": "057",
+        "name": "San Felipe de Aconcagua"
+      },
+      {
+        "code": "058",
+        "name": "Marga Marga"
+      }
+    ]
+  },
+  {
+    "code": "06",
+    "name": "Libertador General Bernardo O'Higgins",
+    "provinces": [
+      {
+        "code": "061",
+        "name": "Cachapoal"
+      },
+      {
+        "code": "062",
+        "name": "Cardenal Caro"
+      },
+      {
+        "code": "063",
+        "name": "Colchagua"
+      }
+    ]
+  },
+  {
+    "code": "07",
+    "name": "Maule",
+    "provinces": [
+      {
+        "code": "071",
+        "name": "Talca"
+      },
+      {
+        "code": "072",
+        "name": "Cauquenes"
+      },
+      {
+        "code": "073",
+        "name": "Curicó"
+      },
+      {
+        "code": "074",
+        "name": "Linares"
+      }
+    ]
+  },
+  {
+    "code": "08",
+    "name": "Biobío",
+    "provinces": [
+      {
+        "code": "081",
+        "name": "Concepción"
+      },
+      {
+        "code": "082",
+        "name": "Arauco"
+      },
+      {
+        "code": "083",
+        "name": "Biobío"
+      }
+    ]
+  },
+  {
+    "code": "09",
+    "name": "La Araucanía",
+    "provinces": [
+      {
+        "code": "091",
+        "name": "Cautín"
+      },
+      {
+        "code": "092",
+        "name": "Malleco"
+      }
+    ]
+  },
+  {
+    "code": "10",
+    "name": "Los Lagos",
+    "provinces": [
+      {
+        "code": "101",
+        "name": "Llanquihue"
+      },
+      {
+        "code": "102",
+        "name": "Chiloé"
+      },
+      {
+        "code": "103",
+        "name": "Osorno"
+      },
+      {
+        "code": "104",
+        "name": "Palena"
+      }
+    ]
+  },
+  {
+    "code": "11",
+    "name": "Aysén del General Carlos Ibáñez del Campo",
+    "provinces": [
+      {
+        "code": "111",
+        "name": "Coyhaique"
+      },
+      {
+        "code": "112",
+        "name": "Aysén"
+      },
+      {
+        "code": "113",
+        "name": "Capitán Prat"
+      },
+      {
+        "code": "114",
+        "name": "General Carrera"
+      }
+    ]
+  },
+  {
+    "code": "12",
+    "name": "Magallanes y de la Antártica Chilena",
+    "provinces": [
+      {
+        "code": "121",
+        "name": "Magallanes"
+      },
+      {
+        "code": "122",
+        "name": "Antártica Chilena"
+      },
+      {
+        "code": "123",
+        "name": "Tierra del Fuego"
+      },
+      {
+        "code": "124",
+        "name": "Última Esperanza"
+      }
+    ]
+  },
+  {
+    "code": "13",
+    "name": "Metropolitana de Santiago",
+    "provinces": [
+      {
+        "code": "131",
+        "name": "Santiago"
+      },
+      {
+        "code": "132",
+        "name": "Cordillera"
+      },
+      {
+        "code": "133",
+        "name": "Chacabuco"
+      },
+      {
+        "code": "134",
+        "name": "Maipo"
+      },
+      {
+        "code": "135",
+        "name": "Melipilla"
+      },
+      {
+        "code": "136",
+        "name": "Talagante"
+      }
+    ]
+  },
+  {
+    "code": "14",
+    "name": "Los Ríos",
+    "provinces": [
+      {
+        "code": "141",
+        "name": "Valdivia"
+      },
+      {
+        "code": "142",
+        "name": "Ranco"
+      }
+    ]
+  },
+  {
+    "code": "15",
+    "name": "Arica y Parinacota",
+    "provinces": [
+      {
+        "code": "151",
+        "name": "Arica"
+      },
+      {
+        "code": "152",
+        "name": "Parinacota"
+      }
+    ]
+  },
+  {
+    "code": "16",
+    "name": "Ñuble",
+    "provinces": [
+      {
+        "code": "161",
+        "name": "Diguillín"
+      },
+      {
+        "code": "162",
+        "name": "Itata"
+      },
+      {
+        "code": "163",
+        "name": "Punilla"
+      }
+    ]
+  }
+]

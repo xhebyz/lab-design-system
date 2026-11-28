@@ -1,0 +1,216 @@
+{
+  "packageManager": "pnpm@10.34.5",
+  "lockfileVersion": "9.0",
+  "resolutionSource": "pnpm-lock.yaml > importers > .",
+  "groups": {
+    "dependencies": {
+      "react": {
+        "declared": "^19.2.0",
+        "resolved": "19.3.1"
+      },
+      "react-dom": {
+        "declared": "^19.2.0",
+        "resolved": "19.3.1"
+      },
+      "radix-ui": {
+        "declared": "^1.4.3",
+        "resolved": "1.8.1"
+      },
+      "lucide-react": {
+        "declared": "^0.577.0",
+        "resolved": "0.577.0"
+      },
+      "recharts": {
+        "declared": "^3.7.0",
+        "resolved": "3.11.1"
+      },
+      "react-hook-form": {
+        "declared": "^7.71.0",
+        "resolved": "7.92.0"
+      },
+      "@hookform/resolvers": {
+        "declared": "^5.2.2",
+        "resolved": "5.9.2"
+      },
+      "zod": {
+        "declared": "^4.3.0",
+        "resolved": "4.6.7"
+      },
+      "katex": {
+        "declared": "^0.16.28",
+        "resolved": "0.16.47"
+      },
+      "clsx": {
+        "declared": "^2.1.1",
+        "resolved": "2.1.1"
+      },
+      "tailwind-merge": {
+        "declared": "^3.5.0",
+        "resolved": "3.7.1"
+      },
+      "@fontsource-variable/inter": {
+        "declared": "^5.2.0",
+        "resolved": "5.3.0"
+      },
+      "@fontsource-variable/space-grotesk": {
+        "declared": "^5.2.0",
+        "resolved": "5.3.0"
+      },
+      "@fontsource-variable/jetbrains-mono": {
+        "declared": "^5.2.0",
+        "resolved": "5.3.0"
+      }
+    },
+    "devDependencies": {
+      "vite": {
+        "declared": "^7.3.0",
+        "resolved": "7.3.8"
+      },
+      "@vitejs/plugin-react": {
+        "declared": "^5.1.0",
+        "resolved": "5.2.0"
+      },
+      "tailwindcss": {
+        "declared": "^4.2.0",
+        "resolved": "4.3.5"
+      },
+      "@tailwindcss/vite": {
+        "declared": "^4.2.0",
+        "resolved": "4.3.5"
+      },
+      "typescript": {
+        "declared": "~5.9.3",
+        "resolved": "5.9.3"
+      },
+      "@types/react": {
+        "declared": "^19.2.0",
+        "resolved": "19.3.3"
+      },
+      "@types/react-dom": {
+        "declared": "^19.2.0",
+        "resolved": "19.3.0"
+      },
+      "@types/katex": {
+        "declared": "^0.16.7",
+        "resolved": "0.16.8"
+      },
+      "@types/node": {
+        "declared": "^22.0.0",
+        "resolved": "22.20.7"
+      },
+      "vitest": {
+        "declared": "^4.0.0",
+        "resolved": "4.1.12"
+      },
+      "jsdom": {
+        "declared": "^28.0.0",
+        "resolved": "28.1.0"
+      },
+      "@testing-library/react": {
+        "declared": "^16.3.0",
+        "resolved": "16.3.3"
+      },
+      "@testing-library/user-event": {
+        "declared": "^14.6.1",
+        "resolved": "14.6.13"
+      },
+      "@testing-library/jest-dom": {
+        "declared": "^6.9.0",
+        "resolved": "6.10.0"
+      },
+      "axe-core": {
+        "declared": "^4.11.0",
+        "resolved": "4.14.1"
+      },
+      "eslint": {
+        "declared": "^9.39.0",
+        "resolved": "9.39.5"
+      },
+      "@eslint/js": {
+        "declared": "^9.39.0",
+        "resolved": "9.39.5"
+      },
+      "typescript-eslint": {
+        "declared": "^8.54.0",
+        "resolved": "8.74.0"
+      },
+      "eslint-plugin-react-hooks": {
+        "declared": "^7.0.1",
+        "resolved": "7.1.1"
+      },
+      "globals": {
+        "declared": "^16.5.0",
+        "resolved": "16.5.0"
+      },
+      "prettier": {
+        "declared": "^3.8.0",
+        "resolved": "3.10.1"
+      }
+    }
+  },
+  "plannedPackages": {
+    "@seba-araos/brand": {
+      "external": [
+        "@fontsource-variable/inter",
+        "@fontsource-variable/space-grotesk",
+        "@fontsource-variable/jetbrains-mono"
+      ],
+      "notes": "SVG y PNG sin dependencias; fuentes opcionales como CSS"
+    },
+    "@seba-araos/tokens": {
+      "external": [],
+      "notes": "tokens.css funciona en CSS estándar; Tailwind solo como adaptador"
+    },
+    "@seba-araos/ui": {
+      "external": [
+        "react",
+        "react-dom",
+        "radix-ui",
+        "lucide-react",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "notes": "React como peer; react-dom para el consumidor y los portales"
+    },
+    "@seba-araos/civic": {
+      "external": [
+        "react",
+        "lucide-react",
+        "react-hook-form",
+        "@hookform/resolvers",
+        "zod"
+      ],
+      "notes": "formularios y validación según las piezas publicadas"
+    },
+    "@seba-araos/charts": {
+      "external": [
+        "react",
+        "react-dom",
+        "recharts"
+      ],
+      "notes": "React y renderer de React como peers; internacionalización con Intl"
+    },
+    "@seba-araos/math": {
+      "external": [
+        "react",
+        "katex"
+      ],
+      "notes": "CSS y fuentes KaTeX requeridos para el HTML renderizado"
+    }
+  },
+  "tailwind": {
+    "major": 4,
+    "cssEntry": "src/styles/index.css",
+    "integration": "@tailwindcss/vite",
+    "configFile": null,
+    "shadcnConfig": "components.json",
+    "shadcnStyle": "new-york",
+    "classPrefix": "",
+    "nativeCSS": true
+  },
+  "notPresent": [
+    "shadcn/ui como paquete npm",
+    "Zustand",
+    "tailwind.config.*"
+  ]
+}

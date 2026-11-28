@@ -1,0 +1,92 @@
+[
+  {
+    "level": "national",
+    "code": "CL",
+    "name": "Chile",
+    "price": 532162,
+    "year": 2027,
+    "type": "Proyección",
+    "status": "Pendiente de verificación",
+    "source": "pluxee"
+  },
+  {
+    "level": "region",
+    "code": "13",
+    "name": "Metropolitana",
+    "price": 544260,
+    "year": null,
+    "type": "Estudio de mercado",
+    "status": "Pendiente de verificación",
+    "source": null
+  },
+  {
+    "level": "commune",
+    "code": "13115",
+    "name": "Lo Barnechea",
+    "price": 676067,
+    "year": null,
+    "type": "Estudio de mercado",
+    "status": "Pendiente de verificación",
+    "source": null
+  },
+  {
+    "level": "commune",
+    "code": "13132",
+    "name": "Vitacura",
+    "price": 624247,
+    "year": null,
+    "type": "Estudio de mercado",
+    "status": "Pendiente de verificación",
+    "source": null
+  },
+  {
+    "level": "commune",
+    "code": "13114",
+    "name": "Las Condes",
+    "price": 596255,
+    "year": null,
+    "type": "Estudio de mercado",
+    "status": "Pendiente de verificación",
+    "source": null
+  },
+  {
+    "level": "commune",
+    "code": "13117",
+    "name": "Lo Prado",
+    "price": 600000,
+    "year": null,
+    "type": "Estudio de mercado",
+    "status": "Pendiente de verificación",
+    "source": null
+  },
+  {
+    "level": "commune",
+    "code": "13605",
+    "name": "Peñaflor",
+    "price": 600000,
+    "year": null,
+    "type": "Estudio de mercado",
+    "status": "Pendiente de verificación",
+    "source": null
+  },
+  {
+    "level": "commune",
+    "code": "13124",
+    "name": "Pudahuel",
+    "price": 592132,
+    "year": null,
+    "type": "Estudio de mercado",
+    "status": "Pendiente de verificación",
+    "source": null
+  },
+  {
+    "level": "commune",
+    "code": "13501",
+    "name": "Melipilla",
+    "price": 408991,
+    "year": null,
+    "type": "Estudio de mercado",
+    "status": "Pendiente de verificación",
+    "source": null
+  }
+]

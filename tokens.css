@@ -1,0 +1,57 @@
+/* Original · src/styles/index.css. Solo declaraciones CSS personalizadas. */
+:root {
+  --background: #101210;
+  --surface: #191d18;
+  --ink: #f5f5f0;
+  --muted: #a3ada0;
+  --accent: #c5fa43;
+  --primary-foreground: #101210;
+  --border: #30382c;
+  --control-border: #6a7865;
+  --warning: #e9b872;
+  --error: #e77c68;
+  --info: #7ca9e8;
+  --family: #e9b872;
+  --supplement: #86aa39;
+  --visual-bg: #151b12;
+  --heading: 'Space Grotesk Variable', system-ui, sans-serif;
+  --body: 'Inter Variable', system-ui, sans-serif;
+  --mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+}
+
+:root[data-theme='light'] {
+  --background: #f3f5eb;
+  --surface: #fffef9;
+  --ink: #192016;
+  --muted: #465440;
+  --accent: #396800;
+  --primary-foreground: #fffef9;
+  --border: #ccd5c1;
+  --control-border: #76846e;
+  --warning: #88500b;
+  --error: #a43a29;
+  --info: #244f9a;
+  --family: #bb7923;
+  --supplement: #77923e;
+  --visual-bg: #e8efdc;
+}
+
+/* Adaptador Tailwind original (copiar dentro de una hoja procesada por Tailwind v4):
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--ink);
+  --color-primary: var(--accent);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-border: var(--border);
+}
+*/
+
+/* Propuesta · opt-in. Las variables originales siguen intactas. */
+[data-brand="lab"] {
+  --lab-white: #FFFFFF;
+  --lab-charcoal: #101010;
+  --lab-electric-lime: #C6FF00;
+  --lab-neutral: #737373;
+  --lab-surface: #F2F2F2;
+  --lab-critical: #E53935;
+}

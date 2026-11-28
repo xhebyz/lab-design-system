@@ -1,0 +1,13 @@
+{
+  "version": "preliminar-2026-11-26",
+  "validated": false,
+  "defaultContribution": 376000,
+  "months": 12,
+  "supplementCap": 0.15,
+  "hypotheticalCap": 0.2,
+  "bands": [
+    { "max": 40, "rate": 0.5 },
+    { "max": 60, "rate": 0.3 },
+    { "max": 100, "rate": 0 }
+  ]
+}

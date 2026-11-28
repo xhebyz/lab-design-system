@@ -1,0 +1,1732 @@
+[
+  {
+    "code": "01101",
+    "name": "Iquique",
+    "province": "011"
+  },
+  {
+    "code": "01107",
+    "name": "Alto Hospicio",
+    "province": "011"
+  },
+  {
+    "code": "01401",
+    "name": "Pozo Almonte",
+    "province": "014"
+  },
+  {
+    "code": "01402",
+    "name": "Camiña",
+    "province": "014"
+  },
+  {
+    "code": "01403",
+    "name": "Colchane",
+    "province": "014"
+  },
+  {
+    "code": "01404",
+    "name": "Huara",
+    "province": "014"
+  },
+  {
+    "code": "01405",
+    "name": "Pica",
+    "province": "014"
+  },
+  {
+    "code": "02101",
+    "name": "Antofagasta",
+    "province": "021"
+  },
+  {
+    "code": "02102",
+    "name": "Mejillones",
+    "province": "021"
+  },
+  {
+    "code": "02103",
+    "name": "Sierra Gorda",
+    "province": "021"
+  },
+  {
+    "code": "02104",
+    "name": "Taltal",
+    "province": "021"
+  },
+  {
+    "code": "02201",
+    "name": "Calama",
+    "province": "022"
+  },
+  {
+    "code": "02202",
+    "name": "Ollagüe",
+    "province": "022"
+  },
+  {
+    "code": "02203",
+    "name": "San Pedro de Atacama",
+    "province": "022"
+  },
+  {
+    "code": "02301",
+    "name": "Tocopilla",
+    "province": "023"
+  },
+  {
+    "code": "02302",
+    "name": "María Elena",
+    "province": "023"
+  },
+  {
+    "code": "03101",
+    "name": "Copiapó",
+    "province": "031"
+  },
+  {
+    "code": "03102",
+    "name": "Caldera",
+    "province": "031"
+  },
+  {
+    "code": "03103",
+    "name": "Tierra Amarilla",
+    "province": "031"
+  },
+  {
+    "code": "03201",
+    "name": "Chañaral",
+    "province": "032"
+  },
+  {
+    "code": "03202",
+    "name": "Diego de Almagro",
+    "province": "032"
+  },
+  {
+    "code": "03301",
+    "name": "Vallenar",
+    "province": "033"
+  },
+  {
+    "code": "03302",
+    "name": "Alto del Carmen",
+    "province": "033"
+  },
+  {
+    "code": "03303",
+    "name": "Freirina",
+    "province": "033"
+  },
+  {
+    "code": "03304",
+    "name": "Huasco",
+    "province": "033"
+  },
+  {
+    "code": "04101",
+    "name": "La Serena",
+    "province": "041"
+  },
+  {
+    "code": "04102",
+    "name": "Coquimbo",
+    "province": "041"
+  },
+  {
+    "code": "04103",
+    "name": "Andacollo",
+    "province": "041"
+  },
+  {
+    "code": "04104",
+    "name": "La Higuera",
+    "province": "041"
+  },
+  {
+    "code": "04105",
+    "name": "Paiguano",
+    "province": "041"
+  },
+  {
+    "code": "04106",
+    "name": "Vicuña",
+    "province": "041"
+  },
+  {
+    "code": "04201",
+    "name": "Illapel",
+    "province": "042"
+  },
+  {
+    "code": "04202",
+    "name": "Canela",
+    "province": "042"
+  },
+  {
+    "code": "04203",
+    "name": "Los Vilos",
+    "province": "042"
+  },
+  {
+    "code": "04204",
+    "name": "Salamanca",
+    "province": "042"
+  },
+  {
+    "code": "04301",
+    "name": "Ovalle",
+    "province": "043"
+  },
+  {
+    "code": "04302",
+    "name": "Combarbalá",
+    "province": "043"
+  },
+  {
+    "code": "04303",
+    "name": "Monte Patria",
+    "province": "043"
+  },
+  {
+    "code": "04304",
+    "name": "Punitaqui",
+    "province": "043"
+  },
+  {
+    "code": "04305",
+    "name": "Río Hurtado",
+    "province": "043"
+  },
+  {
+    "code": "05101",
+    "name": "Valparaíso",
+    "province": "051"
+  },
+  {
+    "code": "05102",
+    "name": "Casablanca",
+    "province": "051"
+  },
+  {
+    "code": "05103",
+    "name": "Concón",
+    "province": "051"
+  },
+  {
+    "code": "05104",
+    "name": "Juan Fernández",
+    "province": "051"
+  },
+  {
+    "code": "05105",
+    "name": "Puchuncaví",
+    "province": "051"
+  },
+  {
+    "code": "05107",
+    "name": "Quintero",
+    "province": "051"
+  },
+  {
+    "code": "05109",
+    "name": "Viña del Mar",
+    "province": "051"
+  },
+  {
+    "code": "05201",
+    "name": "Isla de Pascua",
+    "province": "052"
+  },
+  {
+    "code": "05301",
+    "name": "Los Andes",
+    "province": "053"
+  },
+  {
+    "code": "05302",
+    "name": "Calle Larga",
+    "province": "053"
+  },
+  {
+    "code": "05303",
+    "name": "Rinconada",
+    "province": "053"
+  },
+  {
+    "code": "05304",
+    "name": "San Esteban",
+    "province": "053"
+  },
+  {
+    "code": "05401",
+    "name": "La Ligua",
+    "province": "054"
+  },
+  {
+    "code": "05402",
+    "name": "Cabildo",
+    "province": "054"
+  },
+  {
+    "code": "05403",
+    "name": "Papudo",
+    "province": "054"
+  },
+  {
+    "code": "05404",
+    "name": "Petorca",
+    "province": "054"
+  },
+  {
+    "code": "05405",
+    "name": "Zapallar",
+    "province": "054"
+  },
+  {
+    "code": "05501",
+    "name": "Quillota",
+    "province": "055"
+  },
+  {
+    "code": "05502",
+    "name": "Calera",
+    "province": "055"
+  },
+  {
+    "code": "05503",
+    "name": "Hijuelas",
+    "province": "055"
+  },
+  {
+    "code": "05504",
+    "name": "La Cruz",
+    "province": "055"
+  },
+  {
+    "code": "05506",
+    "name": "Nogales",
+    "province": "055"
+  },
+  {
+    "code": "05601",
+    "name": "San Antonio",
+    "province": "056"
+  },
+  {
+    "code": "05602",
+    "name": "Algarrobo",
+    "province": "056"
+  },
+  {
+    "code": "05603",
+    "name": "Cartagena",
+    "province": "056"
+  },
+  {
+    "code": "05604",
+    "name": "El Quisco",
+    "province": "056"
+  },
+  {
+    "code": "05605",
+    "name": "El Tabo",
+    "province": "056"
+  },
+  {
+    "code": "05606",
+    "name": "Santo Domingo",
+    "province": "056"
+  },
+  {
+    "code": "05701",
+    "name": "San Felipe",
+    "province": "057"
+  },
+  {
+    "code": "05702",
+    "name": "Catemu",
+    "province": "057"
+  },
+  {
+    "code": "05703",
+    "name": "Llaillay",
+    "province": "057"
+  },
+  {
+    "code": "05704",
+    "name": "Panquehue",
+    "province": "057"
+  },
+  {
+    "code": "05705",
+    "name": "Putaendo",
+    "province": "057"
+  },
+  {
+    "code": "05706",
+    "name": "Santa María",
+    "province": "057"
+  },
+  {
+    "code": "05801",
+    "name": "Quilpué",
+    "province": "058"
+  },
+  {
+    "code": "05802",
+    "name": "Limache",
+    "province": "058"
+  },
+  {
+    "code": "05803",
+    "name": "Olmué",
+    "province": "058"
+  },
+  {
+    "code": "05804",
+    "name": "Villa Alemana",
+    "province": "058"
+  },
+  {
+    "code": "06101",
+    "name": "Rancagua",
+    "province": "061"
+  },
+  {
+    "code": "06102",
+    "name": "Codegua",
+    "province": "061"
+  },
+  {
+    "code": "06103",
+    "name": "Coinco",
+    "province": "061"
+  },
+  {
+    "code": "06104",
+    "name": "Coltauco",
+    "province": "061"
+  },
+  {
+    "code": "06105",
+    "name": "Doñihue",
+    "province": "061"
+  },
+  {
+    "code": "06106",
+    "name": "Graneros",
+    "province": "061"
+  },
+  {
+    "code": "06107",
+    "name": "Las Cabras",
+    "province": "061"
+  },
+  {
+    "code": "06108",
+    "name": "Machalí",
+    "province": "061"
+  },
+  {
+    "code": "06109",
+    "name": "Malloa",
+    "province": "061"
+  },
+  {
+    "code": "06110",
+    "name": "Mostazal",
+    "province": "061"
+  },
+  {
+    "code": "06111",
+    "name": "Olivar",
+    "province": "061"
+  },
+  {
+    "code": "06112",
+    "name": "Peumo",
+    "province": "061"
+  },
+  {
+    "code": "06113",
+    "name": "Pichidegua",
+    "province": "061"
+  },
+  {
+    "code": "06114",
+    "name": "Quinta de Tilcoco",
+    "province": "061"
+  },
+  {
+    "code": "06115",
+    "name": "Rengo",
+    "province": "061"
+  },
+  {
+    "code": "06116",
+    "name": "Requínoa",
+    "province": "061"
+  },
+  {
+    "code": "06117",
+    "name": "San Vicente",
+    "province": "061"
+  },
+  {
+    "code": "06201",
+    "name": "Pichilemu",
+    "province": "062"
+  },
+  {
+    "code": "06202",
+    "name": "La Estrella",
+    "province": "062"
+  },
+  {
+    "code": "06203",
+    "name": "Litueche",
+    "province": "062"
+  },
+  {
+    "code": "06204",
+    "name": "Marchihue",
+    "province": "062"
+  },
+  {
+    "code": "06205",
+    "name": "Navidad",
+    "province": "062"
+  },
+  {
+    "code": "06206",
+    "name": "Paredones",
+    "province": "062"
+  },
+  {
+    "code": "06301",
+    "name": "San Fernando",
+    "province": "063"
+  },
+  {
+    "code": "06302",
+    "name": "Chépica",
+    "province": "063"
+  },
+  {
+    "code": "06303",
+    "name": "Chimbarongo",
+    "province": "063"
+  },
+  {
+    "code": "06304",
+    "name": "Lolol",
+    "province": "063"
+  },
+  {
+    "code": "06305",
+    "name": "Nancagua",
+    "province": "063"
+  },
+  {
+    "code": "06306",
+    "name": "Palmilla",
+    "province": "063"
+  },
+  {
+    "code": "06307",
+    "name": "Peralillo",
+    "province": "063"
+  },
+  {
+    "code": "06308",
+    "name": "Placilla",
+    "province": "063"
+  },
+  {
+    "code": "06309",
+    "name": "Pumanque",
+    "province": "063"
+  },
+  {
+    "code": "06310",
+    "name": "Santa Cruz",
+    "province": "063"
+  },
+  {
+    "code": "07101",
+    "name": "Talca",
+    "province": "071"
+  },
+  {
+    "code": "07102",
+    "name": "Constitución",
+    "province": "071"
+  },
+  {
+    "code": "07103",
+    "name": "Curepto",
+    "province": "071"
+  },
+  {
+    "code": "07104",
+    "name": "Empedrado",
+    "province": "071"
+  },
+  {
+    "code": "07105",
+    "name": "Maule",
+    "province": "071"
+  },
+  {
+    "code": "07106",
+    "name": "Pelarco",
+    "province": "071"
+  },
+  {
+    "code": "07107",
+    "name": "Pencahue",
+    "province": "071"
+  },
+  {
+    "code": "07108",
+    "name": "Río Claro",
+    "province": "071"
+  },
+  {
+    "code": "07109",
+    "name": "San Clemente",
+    "province": "071"
+  },
+  {
+    "code": "07110",
+    "name": "San Rafael",
+    "province": "071"
+  },
+  {
+    "code": "07201",
+    "name": "Cauquenes",
+    "province": "072"
+  },
+  {
+    "code": "07202",
+    "name": "Chanco",
+    "province": "072"
+  },
+  {
+    "code": "07203",
+    "name": "Pelluhue",
+    "province": "072"
+  },
+  {
+    "code": "07301",
+    "name": "Curicó",
+    "province": "073"
+  },
+  {
+    "code": "07302",
+    "name": "Hualañé",
+    "province": "073"
+  },
+  {
+    "code": "07303",
+    "name": "Licantén",
+    "province": "073"
+  },
+  {
+    "code": "07304",
+    "name": "Molina",
+    "province": "073"
+  },
+  {
+    "code": "07305",
+    "name": "Rauco",
+    "province": "073"
+  },
+  {
+    "code": "07306",
+    "name": "Romeral",
+    "province": "073"
+  },
+  {
+    "code": "07307",
+    "name": "Sagrada Familia",
+    "province": "073"
+  },
+  {
+    "code": "07308",
+    "name": "Teno",
+    "province": "073"
+  },
+  {
+    "code": "07309",
+    "name": "Vichuquén",
+    "province": "073"
+  },
+  {
+    "code": "07401",
+    "name": "Linares",
+    "province": "074"
+  },
+  {
+    "code": "07402",
+    "name": "Colbún",
+    "province": "074"
+  },
+  {
+    "code": "07403",
+    "name": "Longaví",
+    "province": "074"
+  },
+  {
+    "code": "07404",
+    "name": "Parral",
+    "province": "074"
+  },
+  {
+    "code": "07405",
+    "name": "Retiro",
+    "province": "074"
+  },
+  {
+    "code": "07406",
+    "name": "San Javier",
+    "province": "074"
+  },
+  {
+    "code": "07407",
+    "name": "Villa Alegre",
+    "province": "074"
+  },
+  {
+    "code": "07408",
+    "name": "Yerbas Buenas",
+    "province": "074"
+  },
+  {
+    "code": "08101",
+    "name": "Concepción",
+    "province": "081"
+  },
+  {
+    "code": "08102",
+    "name": "Coronel",
+    "province": "081"
+  },
+  {
+    "code": "08103",
+    "name": "Chiguayante",
+    "province": "081"
+  },
+  {
+    "code": "08104",
+    "name": "Florida",
+    "province": "081"
+  },
+  {
+    "code": "08105",
+    "name": "Hualqui",
+    "province": "081"
+  },
+  {
+    "code": "08106",
+    "name": "Lota",
+    "province": "081"
+  },
+  {
+    "code": "08107",
+    "name": "Penco",
+    "province": "081"
+  },
+  {
+    "code": "08108",
+    "name": "San Pedro de la Paz",
+    "province": "081"
+  },
+  {
+    "code": "08109",
+    "name": "Santa Juana",
+    "province": "081"
+  },
+  {
+    "code": "08110",
+    "name": "Talcahuano",
+    "province": "081"
+  },
+  {
+    "code": "08111",
+    "name": "Tomé",
+    "province": "081"
+  },
+  {
+    "code": "08112",
+    "name": "Hualpén",
+    "province": "081"
+  },
+  {
+    "code": "08201",
+    "name": "Lebu",
+    "province": "082"
+  },
+  {
+    "code": "08202",
+    "name": "Arauco",
+    "province": "082"
+  },
+  {
+    "code": "08203",
+    "name": "Cañete",
+    "province": "082"
+  },
+  {
+    "code": "08204",
+    "name": "Contulmo",
+    "province": "082"
+  },
+  {
+    "code": "08205",
+    "name": "Curanilahue",
+    "province": "082"
+  },
+  {
+    "code": "08206",
+    "name": "Los Alamos",
+    "province": "082"
+  },
+  {
+    "code": "08207",
+    "name": "Tirúa",
+    "province": "082"
+  },
+  {
+    "code": "08301",
+    "name": "Los Angeles",
+    "province": "083"
+  },
+  {
+    "code": "08302",
+    "name": "Antuco",
+    "province": "083"
+  },
+  {
+    "code": "08303",
+    "name": "Cabrero",
+    "province": "083"
+  },
+  {
+    "code": "08304",
+    "name": "Laja",
+    "province": "083"
+  },
+  {
+    "code": "08305",
+    "name": "Mulchén",
+    "province": "083"
+  },
+  {
+    "code": "08306",
+    "name": "Nacimiento",
+    "province": "083"
+  },
+  {
+    "code": "08307",
+    "name": "Negrete",
+    "province": "083"
+  },
+  {
+    "code": "08308",
+    "name": "Quilaco",
+    "province": "083"
+  },
+  {
+    "code": "08309",
+    "name": "Quilleco",
+    "province": "083"
+  },
+  {
+    "code": "08310",
+    "name": "San Rosendo",
+    "province": "083"
+  },
+  {
+    "code": "08311",
+    "name": "Santa Bárbara",
+    "province": "083"
+  },
+  {
+    "code": "08312",
+    "name": "Tucapel",
+    "province": "083"
+  },
+  {
+    "code": "08313",
+    "name": "Yumbel",
+    "province": "083"
+  },
+  {
+    "code": "08314",
+    "name": "Alto Biobío",
+    "province": "083"
+  },
+  {
+    "code": "09101",
+    "name": "Temuco",
+    "province": "091"
+  },
+  {
+    "code": "09102",
+    "name": "Carahue",
+    "province": "091"
+  },
+  {
+    "code": "09103",
+    "name": "Cunco",
+    "province": "091"
+  },
+  {
+    "code": "09104",
+    "name": "Curarrehue",
+    "province": "091"
+  },
+  {
+    "code": "09105",
+    "name": "Freire",
+    "province": "091"
+  },
+  {
+    "code": "09106",
+    "name": "Galvarino",
+    "province": "091"
+  },
+  {
+    "code": "09107",
+    "name": "Gorbea",
+    "province": "091"
+  },
+  {
+    "code": "09108",
+    "name": "Lautaro",
+    "province": "091"
+  },
+  {
+    "code": "09109",
+    "name": "Loncoche",
+    "province": "091"
+  },
+  {
+    "code": "09110",
+    "name": "Melipeuco",
+    "province": "091"
+  },
+  {
+    "code": "09111",
+    "name": "Nueva Imperial",
+    "province": "091"
+  },
+  {
+    "code": "09112",
+    "name": "Padre Las Casas",
+    "province": "091"
+  },
+  {
+    "code": "09113",
+    "name": "Perquenco",
+    "province": "091"
+  },
+  {
+    "code": "09114",
+    "name": "Pitrufquén",
+    "province": "091"
+  },
+  {
+    "code": "09115",
+    "name": "Pucón",
+    "province": "091"
+  },
+  {
+    "code": "09116",
+    "name": "Saavedra",
+    "province": "091"
+  },
+  {
+    "code": "09117",
+    "name": "Teodoro Schmidt",
+    "province": "091"
+  },
+  {
+    "code": "09118",
+    "name": "Toltén",
+    "province": "091"
+  },
+  {
+    "code": "09119",
+    "name": "Vilcún",
+    "province": "091"
+  },
+  {
+    "code": "09120",
+    "name": "Villarrica",
+    "province": "091"
+  },
+  {
+    "code": "09121",
+    "name": "Cholchol",
+    "province": "091"
+  },
+  {
+    "code": "09201",
+    "name": "Angol",
+    "province": "092"
+  },
+  {
+    "code": "09202",
+    "name": "Collipulli",
+    "province": "092"
+  },
+  {
+    "code": "09203",
+    "name": "Curacautín",
+    "province": "092"
+  },
+  {
+    "code": "09204",
+    "name": "Ercilla",
+    "province": "092"
+  },
+  {
+    "code": "09205",
+    "name": "Lonquimay",
+    "province": "092"
+  },
+  {
+    "code": "09206",
+    "name": "Los Sauces",
+    "province": "092"
+  },
+  {
+    "code": "09207",
+    "name": "Lumaco",
+    "province": "092"
+  },
+  {
+    "code": "09208",
+    "name": "Purén",
+    "province": "092"
+  },
+  {
+    "code": "09209",
+    "name": "Renaico",
+    "province": "092"
+  },
+  {
+    "code": "09210",
+    "name": "Traiguén",
+    "province": "092"
+  },
+  {
+    "code": "09211",
+    "name": "Victoria",
+    "province": "092"
+  },
+  {
+    "code": "10101",
+    "name": "Puerto Montt",
+    "province": "101"
+  },
+  {
+    "code": "10102",
+    "name": "Calbuco",
+    "province": "101"
+  },
+  {
+    "code": "10103",
+    "name": "Cochamó",
+    "province": "101"
+  },
+  {
+    "code": "10104",
+    "name": "Fresia",
+    "province": "101"
+  },
+  {
+    "code": "10105",
+    "name": "Frutillar",
+    "province": "101"
+  },
+  {
+    "code": "10106",
+    "name": "Los Muermos",
+    "province": "101"
+  },
+  {
+    "code": "10107",
+    "name": "Llanquihue",
+    "province": "101"
+  },
+  {
+    "code": "10108",
+    "name": "Maullín",
+    "province": "101"
+  },
+  {
+    "code": "10109",
+    "name": "Puerto Varas",
+    "province": "101"
+  },
+  {
+    "code": "10201",
+    "name": "Castro",
+    "province": "102"
+  },
+  {
+    "code": "10202",
+    "name": "Ancud",
+    "province": "102"
+  },
+  {
+    "code": "10203",
+    "name": "Chonchi",
+    "province": "102"
+  },
+  {
+    "code": "10204",
+    "name": "Curaco de Vélez",
+    "province": "102"
+  },
+  {
+    "code": "10205",
+    "name": "Dalcahue",
+    "province": "102"
+  },
+  {
+    "code": "10206",
+    "name": "Puqueldón",
+    "province": "102"
+  },
+  {
+    "code": "10207",
+    "name": "Queilén",
+    "province": "102"
+  },
+  {
+    "code": "10208",
+    "name": "Quellón",
+    "province": "102"
+  },
+  {
+    "code": "10209",
+    "name": "Quemchi",
+    "province": "102"
+  },
+  {
+    "code": "10210",
+    "name": "Quinchao",
+    "province": "102"
+  },
+  {
+    "code": "10301",
+    "name": "Osorno",
+    "province": "103"
+  },
+  {
+    "code": "10302",
+    "name": "Puerto Octay",
+    "province": "103"
+  },
+  {
+    "code": "10303",
+    "name": "Purranque",
+    "province": "103"
+  },
+  {
+    "code": "10304",
+    "name": "Puyehue",
+    "province": "103"
+  },
+  {
+    "code": "10305",
+    "name": "Río Negro",
+    "province": "103"
+  },
+  {
+    "code": "10306",
+    "name": "San Juan de la Costa",
+    "province": "103"
+  },
+  {
+    "code": "10307",
+    "name": "San Pablo",
+    "province": "103"
+  },
+  {
+    "code": "10401",
+    "name": "Chaitén",
+    "province": "104"
+  },
+  {
+    "code": "10402",
+    "name": "Futaleufú",
+    "province": "104"
+  },
+  {
+    "code": "10403",
+    "name": "Hualaihué",
+    "province": "104"
+  },
+  {
+    "code": "10404",
+    "name": "Palena",
+    "province": "104"
+  },
+  {
+    "code": "11101",
+    "name": "Coyhaique",
+    "province": "111"
+  },
+  {
+    "code": "11102",
+    "name": "Lago Verde",
+    "province": "111"
+  },
+  {
+    "code": "11201",
+    "name": "Aysén",
+    "province": "112"
+  },
+  {
+    "code": "11202",
+    "name": "Cisnes",
+    "province": "112"
+  },
+  {
+    "code": "11203",
+    "name": "Guaitecas",
+    "province": "112"
+  },
+  {
+    "code": "11301",
+    "name": "Cochrane",
+    "province": "113"
+  },
+  {
+    "code": "11302",
+    "name": "O'Higgins",
+    "province": "113"
+  },
+  {
+    "code": "11303",
+    "name": "Tortel",
+    "province": "113"
+  },
+  {
+    "code": "11401",
+    "name": "Chile Chico",
+    "province": "114"
+  },
+  {
+    "code": "11402",
+    "name": "Río Ibáñez",
+    "province": "114"
+  },
+  {
+    "code": "12101",
+    "name": "Punta Arenas",
+    "province": "121"
+  },
+  {
+    "code": "12102",
+    "name": "Laguna Blanca",
+    "province": "121"
+  },
+  {
+    "code": "12103",
+    "name": "Río Verde",
+    "province": "121"
+  },
+  {
+    "code": "12104",
+    "name": "San Gregorio",
+    "province": "121"
+  },
+  {
+    "code": "12201",
+    "name": "Cabo de Hornos",
+    "province": "122"
+  },
+  {
+    "code": "12202",
+    "name": "Antártica",
+    "province": "122"
+  },
+  {
+    "code": "12301",
+    "name": "Porvenir",
+    "province": "123"
+  },
+  {
+    "code": "12302",
+    "name": "Primavera",
+    "province": "123"
+  },
+  {
+    "code": "12303",
+    "name": "Timaukel",
+    "province": "123"
+  },
+  {
+    "code": "12401",
+    "name": "Natales",
+    "province": "124"
+  },
+  {
+    "code": "12402",
+    "name": "Torres del Paine",
+    "province": "124"
+  },
+  {
+    "code": "13101",
+    "name": "Santiago",
+    "province": "131"
+  },
+  {
+    "code": "13102",
+    "name": "Cerrillos",
+    "province": "131"
+  },
+  {
+    "code": "13103",
+    "name": "Cerro Navia",
+    "province": "131"
+  },
+  {
+    "code": "13104",
+    "name": "Conchalí",
+    "province": "131"
+  },
+  {
+    "code": "13105",
+    "name": "El Bosque",
+    "province": "131"
+  },
+  {
+    "code": "13106",
+    "name": "Estación Central",
+    "province": "131"
+  },
+  {
+    "code": "13107",
+    "name": "Huechuraba",
+    "province": "131"
+  },
+  {
+    "code": "13108",
+    "name": "Independencia",
+    "province": "131"
+  },
+  {
+    "code": "13109",
+    "name": "La Cisterna",
+    "province": "131"
+  },
+  {
+    "code": "13110",
+    "name": "La Florida",
+    "province": "131"
+  },
+  {
+    "code": "13111",
+    "name": "La Granja",
+    "province": "131"
+  },
+  {
+    "code": "13112",
+    "name": "La Pintana",
+    "province": "131"
+  },
+  {
+    "code": "13113",
+    "name": "La Reina",
+    "province": "131"
+  },
+  {
+    "code": "13114",
+    "name": "Las Condes",
+    "province": "131"
+  },
+  {
+    "code": "13115",
+    "name": "Lo Barnechea",
+    "province": "131"
+  },
+  {
+    "code": "13116",
+    "name": "Lo Espejo",
+    "province": "131"
+  },
+  {
+    "code": "13117",
+    "name": "Lo Prado",
+    "province": "131"
+  },
+  {
+    "code": "13118",
+    "name": "Macul",
+    "province": "131"
+  },
+  {
+    "code": "13119",
+    "name": "Maipú",
+    "province": "131"
+  },
+  {
+    "code": "13120",
+    "name": "Ñuñoa",
+    "province": "131"
+  },
+  {
+    "code": "13121",
+    "name": "Pedro Aguirre Cerda",
+    "province": "131"
+  },
+  {
+    "code": "13122",
+    "name": "Peñalolén",
+    "province": "131"
+  },
+  {
+    "code": "13123",
+    "name": "Providencia",
+    "province": "131"
+  },
+  {
+    "code": "13124",
+    "name": "Pudahuel",
+    "province": "131"
+  },
+  {
+    "code": "13125",
+    "name": "Quilicura",
+    "province": "131"
+  },
+  {
+    "code": "13126",
+    "name": "Quinta Normal",
+    "province": "131"
+  },
+  {
+    "code": "13127",
+    "name": "Recoleta",
+    "province": "131"
+  },
+  {
+    "code": "13128",
+    "name": "Renca",
+    "province": "131"
+  },
+  {
+    "code": "13129",
+    "name": "San Joaquín",
+    "province": "131"
+  },
+  {
+    "code": "13130",
+    "name": "San Miguel",
+    "province": "131"
+  },
+  {
+    "code": "13131",
+    "name": "San Ramón",
+    "province": "131"
+  },
+  {
+    "code": "13132",
+    "name": "Vitacura",
+    "province": "131"
+  },
+  {
+    "code": "13201",
+    "name": "Puente Alto",
+    "province": "132"
+  },
+  {
+    "code": "13202",
+    "name": "Pirque",
+    "province": "132"
+  },
+  {
+    "code": "13203",
+    "name": "San José de Maipo",
+    "province": "132"
+  },
+  {
+    "code": "13301",
+    "name": "Colina",
+    "province": "133"
+  },
+  {
+    "code": "13302",
+    "name": "Lampa",
+    "province": "133"
+  },
+  {
+    "code": "13303",
+    "name": "Tiltil",
+    "province": "133"
+  },
+  {
+    "code": "13401",
+    "name": "San Bernardo",
+    "province": "134"
+  },
+  {
+    "code": "13402",
+    "name": "Buin",
+    "province": "134"
+  },
+  {
+    "code": "13403",
+    "name": "Calera de Tango",
+    "province": "134"
+  },
+  {
+    "code": "13404",
+    "name": "Paine",
+    "province": "134"
+  },
+  {
+    "code": "13501",
+    "name": "Melipilla",
+    "province": "135"
+  },
+  {
+    "code": "13502",
+    "name": "Alhué",
+    "province": "135"
+  },
+  {
+    "code": "13503",
+    "name": "Curacaví",
+    "province": "135"
+  },
+  {
+    "code": "13504",
+    "name": "María Pinto",
+    "province": "135"
+  },
+  {
+    "code": "13505",
+    "name": "San Pedro",
+    "province": "135"
+  },
+  {
+    "code": "13601",
+    "name": "Talagante",
+    "province": "136"
+  },
+  {
+    "code": "13602",
+    "name": "El Monte",
+    "province": "136"
+  },
+  {
+    "code": "13603",
+    "name": "Isla de Maipo",
+    "province": "136"
+  },
+  {
+    "code": "13604",
+    "name": "Padre Hurtado",
+    "province": "136"
+  },
+  {
+    "code": "13605",
+    "name": "Peñaflor",
+    "province": "136"
+  },
+  {
+    "code": "14101",
+    "name": "Valdivia",
+    "province": "141"
+  },
+  {
+    "code": "14102",
+    "name": "Corral",
+    "province": "141"
+  },
+  {
+    "code": "14103",
+    "name": "Lanco",
+    "province": "141"
+  },
+  {
+    "code": "14104",
+    "name": "Los Lagos",
+    "province": "141"
+  },
+  {
+    "code": "14105",
+    "name": "Máfil",
+    "province": "141"
+  },
+  {
+    "code": "14106",
+    "name": "Mariquina",
+    "province": "141"
+  },
+  {
+    "code": "14107",
+    "name": "Paillaco",
+    "province": "141"
+  },
+  {
+    "code": "14108",
+    "name": "Panguipulli",
+    "province": "141"
+  },
+  {
+    "code": "14201",
+    "name": "La Unión",
+    "province": "142"
+  },
+  {
+    "code": "14202",
+    "name": "Futrono",
+    "province": "142"
+  },
+  {
+    "code": "14203",
+    "name": "Lago Ranco",
+    "province": "142"
+  },
+  {
+    "code": "14204",
+    "name": "Río Bueno",
+    "province": "142"
+  },
+  {
+    "code": "15101",
+    "name": "Arica",
+    "province": "151"
+  },
+  {
+    "code": "15102",
+    "name": "Camarones",
+    "province": "151"
+  },
+  {
+    "code": "15201",
+    "name": "Putre",
+    "province": "152"
+  },
+  {
+    "code": "15202",
+    "name": "General Lagos",
+    "province": "152"
+  },
+  {
+    "code": "16101",
+    "name": "Chillán",
+    "province": "161"
+  },
+  {
+    "code": "16102",
+    "name": "Bulnes",
+    "province": "161"
+  },
+  {
+    "code": "16103",
+    "name": "Chillán Viejo",
+    "province": "161"
+  },
+  {
+    "code": "16104",
+    "name": "El Carmen",
+    "province": "161"
+  },
+  {
+    "code": "16105",
+    "name": "Pemuco",
+    "province": "161"
+  },
+  {
+    "code": "16106",
+    "name": "Pinto",
+    "province": "161"
+  },
+  {
+    "code": "16107",
+    "name": "Quillón",
+    "province": "161"
+  },
+  {
+    "code": "16108",
+    "name": "San Ignacio",
+    "province": "161"
+  },
+  {
+    "code": "16109",
+    "name": "Yungay",
+    "province": "161"
+  },
+  {
+    "code": "16201",
+    "name": "Quirihue",
+    "province": "162"
+  },
+  {
+    "code": "16202",
+    "name": "Cobquecura",
+    "province": "162"
+  },
+  {
+    "code": "16203",
+    "name": "Coelemu",
+    "province": "162"
+  },
+  {
+    "code": "16204",
+    "name": "Ninhue",
+    "province": "162"
+  },
+  {
+    "code": "16205",
+    "name": "Portezuelo",
+    "province": "162"
+  },
+  {
+    "code": "16206",
+    "name": "Ranquil",
+    "province": "162"
+  },
+  {
+    "code": "16207",
+    "name": "Treguaco",
+    "province": "162"
+  },
+  {
+    "code": "16301",
+    "name": "San Carlos",
+    "province": "163"
+  },
+  {
+    "code": "16302",
+    "name": "Coihueco",
+    "province": "163"
+  },
+  {
+    "code": "16303",
+    "name": "Ñiquén",
+    "province": "163"
+  },
+  {
+    "code": "16304",
+    "name": "San Fabián",
+    "province": "163"
+  },
+  {
+    "code": "16305",
+    "name": "San Nicolás",
+    "province": "163"
+  }
+]
