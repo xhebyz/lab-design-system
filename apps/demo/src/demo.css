@@ -1,0 +1,79 @@
+body { margin: 0; }
+
+.demo {
+  min-block-size: 100vh;
+  background: var(--lab-background);
+  color: var(--lab-ink);
+  font-family: var(--lab-font-body);
+}
+
+.shell {
+  max-inline-size: 68rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 5vw, 3rem);
+}
+
+.masthead, .signature, .theme-switch, .examples {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.masthead {
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-block-end: 1px solid var(--lab-border);
+}
+
+.signature {
+  gap: .75rem;
+  font: 700 1.125rem var(--lab-font-heading);
+}
+
+.theme-switch {
+  gap: .6rem;
+  font: 500 .8rem var(--lab-font-mono);
+}
+
+.theme-switch select {
+  min-block-size: var(--lab-control-size);
+  padding-inline: .5rem;
+  border: 1px solid var(--lab-control-border);
+  border-radius: 4px;
+  background: var(--lab-surface);
+  color: var(--lab-ink);
+  font: inherit;
+}
+
+.demo :focus-visible {
+  outline: var(--lab-focus-width) solid var(--lab-focus);
+  outline-offset: var(--lab-focus-offset);
+}
+
+.skip-link {
+  position: absolute;
+  inset-block-start: .75rem;
+  z-index: 1;
+  padding: .75rem;
+  background: var(--lab-surface);
+  color: var(--lab-ink);
+}
+
+.skip-link:not(:focus) { clip-path: inset(50%); }
+
+.intro { padding-block: clamp(2.5rem, 9vw, 6rem); }
+
+.intro h1 {
+  margin: .25em 0 .12em;
+  font: 700 clamp(3.75rem, 12vw, 8.15rem)/.85 var(--lab-font-heading);
+  letter-spacing: -.085em;
+}
+
+.intro p {
+  color: var(--lab-muted);
+  line-height: 1.65;
+}
+
+.examples { gap: .75rem; }
+.result { font: 500 .85rem var(--lab-font-mono); }

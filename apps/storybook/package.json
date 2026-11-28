@@ -1,0 +1,26 @@
+{
+  "name": "@lab/storybook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "storybook dev -p 6006",
+    "typecheck": "tsc --noEmit",
+    "build-storybook": "storybook build",
+    "lint": "eslint . --max-warnings=0"
+  },
+  "dependencies": {
+    "@seba-araos/brand": "workspace:*",
+    "@seba-araos/tokens": "workspace:*",
+    "@seba-araos/ui": "workspace:*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1",
+    "@types/react-dom": "^19.0.0",
+    "storybook": "10.2.8",
+    "@storybook/react-vite": "10.2.8",
+    "@storybook/addon-a11y": "10.2.8"
+  }
+}

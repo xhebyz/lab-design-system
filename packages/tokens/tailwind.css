@@ -1,0 +1,12 @@
+@theme inline {
+  --color-lab-background: var(--lab-background);
+  --color-lab-surface: var(--lab-surface);
+  --color-lab-foreground: var(--lab-ink);
+  --color-lab-muted: var(--lab-muted);
+  --color-lab-primary: var(--lab-accent);
+  --color-lab-primary-foreground: var(--lab-on-accent);
+  --color-lab-border: var(--lab-border);
+  --font-lab-heading: var(--lab-font-heading);
+  --font-lab-body: var(--lab-font-body);
+  --font-lab-mono: var(--lab-font-mono);
+}

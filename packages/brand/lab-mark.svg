@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 36 36">
+  <g transform="rotate(-9 15 15)" fill="none" stroke="currentColor">
+    <path fill="currentColor" d="M.5.5h12.5V13H.5zM17 17h12.5v12.5H17z"/>
+    <path d="M17 .5h12.5V13H17zM.5 17H13v12.5H.5z"/>
+  </g>
+</svg>

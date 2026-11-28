@@ -1,4 +1,39 @@
-# seba.araos / LAB · extracción del sistema visual
+# LAB UI v0.1.0
+
+Monorepo pnpm con tres paquetes ESM con declaraciones TypeScript.
+
+| Paquete | Contenido |
+| --- | --- |
+| `@seba-araos/brand` | Firma, símbolo de cuatro celdas, fuentes locales y recursos originales de Sala Cuna |
+| `@seba-araos/tokens` | Temas claro, oscuro y de compatibilidad, JSON y adaptador Tailwind v4 |
+| `@seba-araos/ui` | `Button`, `Badge` y `Section` para React 18 y 19 |
+
+## Desarrollo
+
+Usa Node 24 y pnpm 10.32.1. El monorepo exige pnpm y versiona un único lockfile, `pnpm-lock.yaml`.
+
+```sh
+pnpm install --frozen-lockfile
+```
+
+| Comando | Resultado |
+| --- | --- |
+| `pnpm dev` | Sirve la demo en el puerto 5173 |
+| `pnpm build` | Compila los tres paquetes y la demo |
+| `pnpm lint` | Ejecuta la configuración compartida de ESLint sobre paquetes, aplicaciones, scripts y pruebas |
+| `pnpm typecheck` | Valida los tipos de los paquetes, aplicaciones y pruebas |
+| `pnpm test` | Ejecuta las pruebas unitarias |
+| `pnpm storybook` | Sirve Storybook en el puerto 6006 |
+| `pnpm build-storybook` | Genera el Storybook estático en `apps/storybook/storybook-static/` |
+| `pnpm check` | Ejecuta lint, typecheck, test, build y build-storybook en ese orden |
+| `pnpm test:a11y` | Ejecuta las pruebas de accesibilidad y teclado en Chromium tras instalarlo con `pnpm exec playwright install chromium` |
+| `pnpm changeset` | Registra un cambio para una entrega futura |
+
+Para ejecutar scripts en todos los paquetes con una entrada propia usa `pnpm -r run lint`. Para compilar únicamente Storybook desde la raíz usa `pnpm build-storybook`.
+
+GitHub Actions ejecuta `pnpm check` y luego las pruebas de accesibilidad. Consulta [la guía de arquitectura y consumo](docs/arquitectura.md) para ver los contratos y el alcance de la validación.
+
+## Extracción original de Sala Cuna
 
 Este archivo documenta la identidad y los patrones encontrados en Sala Cuna Abierta. El ZIP conserva las copias y su procedencia. Los cambios futuros de marca están aislados.
 

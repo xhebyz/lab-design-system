@@ -1,0 +1,87 @@
+.lab-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-block-size: var(--lab-control-size);
+  min-inline-size: var(--lab-control-size);
+  max-inline-size: 100%;
+  padding: .5rem .9rem;
+  border: 1px solid var(--lab-control-border);
+  border-radius: 5px;
+  background: var(--lab-surface);
+  color: var(--lab-ink);
+  cursor: pointer;
+  font: 650 .875rem/1.25 var(--lab-font-body);
+  text-align: center;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.lab-button[data-variant="primary"] {
+  background: var(--lab-accent);
+  border-color: var(--lab-on-accent);
+  color: var(--lab-on-accent);
+}
+
+.lab-button[data-variant="ghost"] {
+  border-color: transparent;
+  background: transparent;
+}
+
+.lab-button:hover:not(:disabled) {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.lab-button:focus-visible {
+  outline: var(--lab-focus-width) solid var(--lab-focus);
+  outline-offset: var(--lab-focus-offset);
+}
+
+.lab-button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.lab-badge {
+  display: inline-block;
+  padding: .26rem .45rem;
+  border: 1px solid var(--lab-border);
+  border-radius: 3px;
+  background: var(--lab-background);
+  color: var(--lab-muted);
+  font: 500 .75rem/1.25 var(--lab-font-mono);
+}
+
+.lab-badge[data-tone="positive"] { color: var(--lab-positive); }
+.lab-badge[data-tone="warning"] { color: var(--lab-warning); }
+
+.lab-section {
+  border-block-start: 1px solid var(--lab-border);
+  padding-block: clamp(2.2rem, 5vw, 4rem);
+  scroll-margin-block-start: 2rem;
+}
+
+.lab-section__marker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem;
+  color: var(--lab-muted);
+  font: 500 .8rem/1.4 var(--lab-font-mono);
+}
+
+.lab-section__title {
+  margin: .4em 0;
+  letter-spacing: -.045em;
+  font: 700 clamp(2.1rem, 5vw, 3.65rem)/1.04 var(--lab-font-heading);
+  overflow-wrap: anywhere;
+}
+
+.lab-section__description {
+  max-inline-size: 65ch;
+  margin-block-end: 1rem;
+  color: var(--lab-muted);
+  font: 400 1rem/1.65 var(--lab-font-body);
+}
