@@ -1,5 +1,7 @@
 # Arquitectura de LAB UI v0.1.0
 
+Esta guía describe la base de compatibilidad. Los componentes de datos y el Storybook editorial se documentan en la [guía de LAB UI v0.2.0](lab-ui-0.2.md).
+
 ## Paquetes y consumo
 
 `brand` y `tokens` son independientes de React. `ui` declara React 18 y 19 como peer dependency, usa Radix Slot para composición y consume el contrato CSS de `tokens`. La demo y Storybook importan las entradas públicas del workspace, que resuelven a las mismas rutas del paquete generado. Ninguna entrada depende de los datos, el cálculo, el enrutamiento o la normativa de Sala Cuna.

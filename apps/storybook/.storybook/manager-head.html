@@ -1,0 +1,56 @@
+<link rel="icon" href="./lab-assets/lab-mark.svg" type="image/svg+xml">
+<style>
+  @font-face {
+    font-family: 'Inter Variable';
+    src: url('./lab-assets/inter.woff2') format('woff2');
+    font-weight: 100 900;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Space Grotesk Variable';
+    src: url('./lab-assets/space-grotesk.woff2') format('woff2');
+    font-weight: 300 700;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'JetBrains Mono Variable';
+    src: url('./lab-assets/jetbrains-mono.woff2') format('woff2');
+    font-weight: 100 800;
+    font-display: swap;
+  }
+  a:has(> img[src$="/lab-mark.svg"]) {
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+  }
+  a > img[src$="/lab-mark.svg"] {
+    box-sizing: border-box;
+    width: 2rem;
+    height: 2rem;
+    padding: .2rem;
+    background: #C6FF00;
+  }
+  a:has(> img[src$="/lab-mark.svg"])::after {
+    content: 'seba.araos / LAB' / '';
+    color: #FFFFFF;
+    font: 700 .95rem 'Space Grotesk Variable', system-ui, sans-serif;
+    letter-spacing: -.04em;
+    white-space: nowrap;
+  }
+  #storybook-explorer-tree .sidebar-item[data-selected="true"] {
+    background: #C6FF00;
+    color: #101010;
+    border-radius: 2px;
+  }
+  #storybook-explorer-tree .sidebar-item[data-selected="true"] svg {
+    color: inherit;
+  }
+  #storybook-explorer-tree :is(a, button):focus-visible {
+    outline: 2px solid #C6FF00;
+    outline-offset: -2px;
+  }
+  #storybook-explorer-tree .sidebar-item[data-selected="true"]:focus-within {
+    outline: 2px solid #101010;
+    outline-offset: -2px;
+  }
+</style>

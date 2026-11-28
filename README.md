@@ -1,12 +1,14 @@
-# LAB UI v0.1.0
+# LAB Design System v0.2.0
 
-Monorepo pnpm con tres paquetes ESM con declaraciones TypeScript.
+Sistema de diseño de seba.araos / LAB para tecnología cívica, datos abiertos y transparencia pública. El monorepo pnpm contiene tres paquetes ESM con declaraciones TypeScript.
 
 | Paquete | Contenido |
 | --- | --- |
 | `@seba-araos/brand` | Firma, símbolo de cuatro celdas, fuentes locales y recursos originales de Sala Cuna |
 | `@seba-araos/tokens` | Temas claro, oscuro y de compatibilidad, JSON y adaptador Tailwind v4 |
-| `@seba-araos/ui` | `Button`, `Badge` y `Section` para React 18 y 19 |
+| `@seba-araos/ui` | Primitivas, presentación de evidencia y estructura editorial para React 18 y 19 |
+
+Consulta [el catálogo publicado](https://lab.sebastianaraos.dev/) y la [guía de LAB UI v0.2.0](docs/lab-ui-0.2.md) para ver componentes, contratos y despliegue.
 
 ## Desarrollo
 
@@ -26,7 +28,7 @@ pnpm install --frozen-lockfile
 | `pnpm storybook` | Sirve Storybook en el puerto 6006 |
 | `pnpm build-storybook` | Genera el Storybook estático en `apps/storybook/storybook-static/` |
 | `pnpm check` | Ejecuta lint, typecheck, test, build y build-storybook en ese orden |
-| `pnpm test:a11y` | Ejecuta las pruebas de accesibilidad y teclado en Chromium tras instalarlo con `pnpm exec playwright install chromium` |
+| `pnpm test:a11y` | Compila Storybook y prueba accesibilidad y teclado en Chromium tras instalarlo con `pnpm exec playwright install chromium` |
 | `pnpm changeset` | Registra un cambio para una entrega futura |
 
 Para ejecutar scripts en todos los paquetes con una entrada propia usa `pnpm -r run lint`. Para compilar únicamente Storybook desde la raíz usa `pnpm build-storybook`.

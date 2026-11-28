@@ -1,17 +1,19 @@
 {
   "name": "@seba-araos/ui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "files": [
     "dist",
-    "styles.css"
+    "styles.css",
+    "math.css"
   ],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
-    "./styles.css": "./styles.css"
+    "./styles.css": "./styles.css",
+    "./math.css": "./math.css"
   },
   "sideEffects": [
     "**/*.css"
@@ -26,9 +28,13 @@
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.2.4",
-    "@seba-araos/tokens": "workspace:^"
+    "@seba-araos/tokens": "workspace:^",
+    "katex": "^0.16.47"
   },
   "peerDependencies": {
     "react": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.8"
   }
 }
