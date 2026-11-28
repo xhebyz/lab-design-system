@@ -131,7 +131,7 @@
   text-underline-offset: .25em;
 }
 
-.editorial :is(a, button):focus-visible {
+.editorial :is(a, button, #muestra):focus-visible {
   outline: var(--lab-focus-width) solid var(--lab-focus);
   outline-offset: var(--lab-focus-offset);
 }
@@ -168,7 +168,7 @@
   display: block;
   min-block-size: .65rem;
   box-sizing: border-box;
-  border: 1px solid var(--lab-on-accent);
+  border-inline-end: 3px solid var(--lab-focus);
   background: var(--lab-accent);
 }
 
@@ -177,5 +177,71 @@
 }
 
 @media (forced-colors: active) {
-  .coverage-bars__track > span { background: Highlight; }
+  .coverage-bars__track > span { forced-color-adjust: none; background: Highlight; border-color: Highlight; }
+}
+
+.editorial-case-link {
+  color: var(--lab-ink);
+  font-weight: 650;
+  text-underline-offset: .25em;
+}
+
+.health-territorial .lab-section {
+  padding-block: clamp(1.5rem, 4vw, 3rem);
+}
+
+.health-filters, .health-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: end;
+}
+
+.health-filters .lab-territory { flex: 1 1 13rem; }
+
+.health-status {
+  color: var(--lab-muted);
+  font: 500 .85rem/1.5 var(--lab-font-mono);
+}
+
+.health-evidence {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1.25rem;
+  margin-block: 1.25rem;
+}
+
+.health-evidence > * {
+  border-block-start: 1px solid var(--lab-border);
+  padding-block-start: .65rem;
+}
+
+.health-downloads { margin-block: 1rem 1.5rem; }
+
+.coverage-bars strong {
+  text-align: end;
+  overflow-wrap: anywhere;
+}
+
+.health-identity {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  gap: 1rem;
+}
+
+.health-identity__sample {
+  border: 1px solid var(--lab-control-border);
+  padding: clamp(1rem, 4vw, 2rem);
+  background: var(--lab-background);
+  color: var(--lab-ink);
+}
+
+.health-identity__sample h2 {
+  font: 700 1.75rem/1.1 var(--lab-font-heading);
+}
+
+.health-identity__surface {
+  border-block-start: 1px solid var(--lab-control-border);
+  padding: 1rem;
+  background: var(--lab-surface);
 }
