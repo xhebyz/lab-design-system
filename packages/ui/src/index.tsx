@@ -78,3 +78,16 @@ export function Section({
     </section>
   )
 }
+
+export { Metric, MetricComparison, DataSource, DataFreshness, Methodology } from './evidence.js'
+export type {
+  MetricProps, MetricComparisonProps, DataSourceProps, DataFreshnessProps, MethodologyProps,
+} from './evidence.js'
+export { DataTable, ChartContainer, DownloadData } from './datasets.js'
+export type { DataColumn, DataTableProps, ChartContainerProps, DownloadDataProps } from './datasets.js'
+export { TerritorySelector, ProjectHeader, ProjectFooter } from './projects.js'
+export type {
+  TerritoryOption, TerritoryGroup, TerritorySelectorProps, ProjectLink, ProjectHeaderProps, ProjectFooterProps,
+} from './projects.js'
+export { Formula } from './formula.js'
+export type { FormulaProps } from './formula.js'

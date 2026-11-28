@@ -1,0 +1,181 @@
+.lab-preview {
+  box-sizing: border-box;
+  min-block-size: 100vh;
+  background: var(--lab-background);
+  color: var(--lab-ink);
+  font: 400 1rem/1.55 var(--lab-font-body);
+}
+
+.lab-specimen {
+  box-sizing: border-box;
+  max-inline-size: 68rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 5vw, 3rem);
+}
+
+.fixture-note {
+  margin: 0 0 1.2rem;
+  color: var(--lab-muted);
+  font: 600 .75rem/1.45 var(--lab-font-mono);
+}
+
+.fixture-stack { display: grid; gap: 1rem; }
+
+.editorial {
+  max-inline-size: 90rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 5vw, 5rem);
+}
+
+.editorial-masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  min-block-size: 5rem;
+  padding-block: .65rem;
+  border-block-end: 1px solid var(--lab-control-border);
+}
+
+.editorial-signature {
+  display: flex;
+  gap: .9rem;
+  align-items: center;
+  font: 700 clamp(1.15rem, 2.5vw, 1.65rem)/1.1 var(--lab-font-heading);
+  letter-spacing: -.045em;
+}
+
+.editorial-meta {
+  color: var(--lab-muted);
+  font: 600 .75rem/1.5 var(--lab-font-mono);
+  text-transform: uppercase;
+}
+
+.editorial-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: end;
+  padding-block: clamp(3rem, 9vw, 9rem);
+  border-block-end: 1px solid var(--lab-control-border);
+}
+
+.editorial-hero h1 {
+  margin: 0;
+  font: 700 clamp(3.5rem, 10vw, 10rem)/.84 var(--lab-font-heading);
+  letter-spacing: -.065em;
+}
+
+.editorial-hero h1 span {
+  display: inline-block;
+  inline-size: .18em;
+  block-size: .18em;
+  margin-inline-start: .07em;
+  border: 1px solid var(--lab-on-accent);
+  background: var(--lab-accent);
+  overflow: hidden;
+  color: transparent;
+}
+
+.editorial-hero p {
+  max-inline-size: 29ch;
+  margin: 0 0 1.45rem;
+  font: 550 clamp(1.05rem, 2.1vw, 1.55rem)/1.35 var(--lab-font-heading);
+}
+
+.editorial-cta {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding-inline: .8rem;
+  border: 1px solid var(--lab-on-accent);
+  background: var(--lab-accent);
+  color: var(--lab-on-accent);
+  font: 650 .82rem/1.3 var(--lab-font-mono);
+  text-decoration: none;
+}
+
+.editorial-cta:hover { text-decoration: underline; }
+
+.editorial-sample {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  gap: clamp(1.5rem, 7vw, 8rem);
+  padding-block: clamp(2rem, 6vw, 5rem);
+}
+
+.editorial-sample h2 {
+  margin-block: .4rem;
+  font: 700 clamp(1.9rem, 5vw, 4rem)/.96 var(--lab-font-heading);
+  letter-spacing: -.065em;
+}
+
+.editorial-sample header > p:not(.editorial-meta) {
+  max-inline-size: 38ch;
+  color: var(--lab-muted);
+}
+
+.editorial-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+}
+
+.editorial-index a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  color: inherit;
+  font-family: var(--lab-font-mono);
+  text-underline-offset: .25em;
+}
+
+.editorial :is(a, button):focus-visible {
+  outline: var(--lab-focus-width) solid var(--lab-focus);
+  outline-offset: var(--lab-focus-offset);
+}
+
+.editorial-evidence {
+  min-inline-size: 0;
+  border-block-start: 4px solid var(--lab-ink);
+  padding-block-start: 1rem;
+}
+
+.coverage-bars {
+  display: grid;
+  gap: .95rem;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  list-style: none;
+}
+
+.coverage-bars li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .25rem .75rem;
+  font: 500 .8rem/1.4 var(--lab-font-mono);
+}
+
+.coverage-bars__track {
+  grid-column: 1 / -1;
+  min-block-size: .65rem;
+  border: 1px solid var(--lab-control-border);
+  background: var(--lab-surface);
+}
+
+.coverage-bars__track > span {
+  display: block;
+  min-block-size: .65rem;
+  box-sizing: border-box;
+  border: 1px solid var(--lab-on-accent);
+  background: var(--lab-accent);
+}
+
+@media (max-width: 44rem) {
+  .editorial-hero, .editorial-sample { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (forced-colors: active) {
+  .coverage-bars__track > span { background: Highlight; }
+}
