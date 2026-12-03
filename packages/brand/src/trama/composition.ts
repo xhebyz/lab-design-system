@@ -152,11 +152,14 @@ export function compositionViewBox(
   return viewBox
 }
 
-export function renderCompositionSvg(
-  composition: TramaComposition,
+export function renderShapesSvg(
+  shapes: readonly TramaShape[],
   options: TramaExportOptions = {},
 ): string {
-  const shapes = compositionShapes(composition)
   const viewBox = compositionViewBox(shapes, options)
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox.join(' ')}">\n${shapes.map(svgPolygon).join('\n')}\n</svg>\n`
+}
+
+export function renderCompositionSvg(composition: TramaComposition, options: TramaExportOptions = {}): string {
+  return renderShapesSvg(compositionShapes(composition), options)
 }

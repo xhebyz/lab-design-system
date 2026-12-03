@@ -1,16 +1,14 @@
 # Roadmap de TRAMA
 
-Cada fase termina con una revisión de criterios y evidencias. La Fase 01 comienza tras la aprobación del usuario y la entrega de la fuente visual.
+La línea gráfica agrupa las antiguas fases 03, 04 y la parte gráfica de 06. TRAMA Magnetic conserva su evaluación e implementación independientes.
 
 | Fase | Estado y dependencia | Entrega y evidencia de cierre |
 | --- | --- | --- |
 | 00 · Auditoría | Completada | Estructura, contratos, fuentes verificadas y ADR preliminar. Línea base: `pnpm check` y 55 pruebas en Chromium correctas. |
 | 01 · Geometría | Completada. Geometría canónica aprobada y comparación archivada. | Registrar origen y revisión del recurso. Vectorizar módulo, incisiones y núcleo. Documentar retícula y pivote. Superponer raster y SVG y revisar simetría, contornos, límites, separación y transformaciones con pruebas unitarias. |
 | 02 · Identidades | Implementada; pendiente de aprobación visual de la galería | Siete presets distinguibles por forma, componentes React, modos claro/oscuro/monocromo y exportación SVG. Verificar SSR, IDs, 16–256 px y ausencia de recortes o colisiones. |
-| 03 · Patrones | Pendiente de aprobación de Fase 02 | Repetición axial, bidimensional y radial, reflexión/rotación alternada, desfase, espaciado y paleta. Verificar patrones mixtos, continuidad, límites y SVG independiente. |
-| 04 · Studio | Pendiente del contrato serializable | Constructor de Storybook con presets, posición/orientación, módulo y núcleo, retícula, fondo y tamaños. Validar cambios en vivo, restablecimiento, copia de API, SVG y round-trip JSON tanto con teclado como con puntero. |
-| 05 · Superficie | Pendiente de retícula, modelo y aprobación del ADR | Gramática Post-SYNCO y ejemplos predefinidos. Verificar arrastre táctil, teclado, selección, rutas ortogonales, ajuste, clamping, persistencia, reinicio y exportación/importación. Edición de conexiones, agrupación, zoom e historial quedan para incrementos posteriores. |
-| 06 · Movimiento | Pendiente de presets y estados | Transiciones finitas de ensamblaje, separación y cambio de identidad. Verificar geometría, interrupción y alternativa quieta con `prefers-reduced-motion`. |
+| TRAMA Design · Patrones, Studio y movimiento gráfico | Implementado sobre la Fase 02. Revisión visual de identidades registrada por separado. | Siete patrones programables, composición editorial, constructor local, exportaciones SVG/JSON y animaciones finitas con movimiento reducido. |
+| TRAMA Magnetic · Superficie | Pendiente del modelo de nodos y de la validación del ADR | Gramática Post-SYNCO, ejemplos predefinidos, arrastre táctil y por teclado, selección, rutas ortogonales, ajuste, persistencia, reinicio y exportación/importación. Edición de aristas, zoom e historial quedan para incrementos posteriores. |
 | 07 · Integración | Pendiente de cierres anteriores | Documentar API, integración y restricciones. Revisar contraste, fidelidad, lector de pantalla, artefactos ESM/CSS y consumo externo con React 18/19. Preparar Changesets y changelog. La publicación queda sujeta a autorización. |
 
 ## Riesgos y decisiones abiertas

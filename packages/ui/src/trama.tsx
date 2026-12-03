@@ -1,8 +1,10 @@
 import {
-  compositionShapes, compositionViewBox, getTramaPreset, transformTramaComposition,
+  compositionShapes, compositionViewBox, createTramaPattern, getTramaPreset, patternShapes,
+  styleTramaPattern, transformTramaComposition, validatePattern,
 } from '@seba-araos/brand/trama'
 import type {
-  TramaAdjustments, TramaComposition, TramaFrame, TramaPreset,
+  TramaAdjustments, TramaAppearance, TramaComposition, TramaFrame, TramaPatternComposition,
+  TramaPatternOptions, TramaPatternPreset, TramaPreset,
 } from '@seba-araos/brand/trama'
 
 type TramaSource =
@@ -56,5 +58,36 @@ export function TramaIdentity({ name, subtitle, className, theme = 'dark', ...sy
         {subtitle && <span className="trama-identity__subtitle">{subtitle}</span>}
       </div>
     </div>
+  )
+}
+
+type TramaPatternSource =
+  | { preset?: TramaPatternPreset; composition?: TramaComposition; pattern?: never }
+  | { preset?: never; composition?: never; pattern: TramaPatternComposition }
+
+export type TramaPatternProps = TramaPatternSource & Partial<TramaPatternOptions> & TramaAppearance & {
+  label?: string
+  className?: string
+  size?: number
+}
+
+export function TramaPattern({
+  preset, composition, pattern, label, className, size,
+  theme, monochrome, color, core, ...options
+}: TramaPatternProps) {
+  if (size !== undefined && (!Number.isFinite(size) || size <= 0)) throw new RangeError('Invalid TRAMA pattern size')
+  const source = pattern ? validatePattern({ ...pattern, ...options }) : createTramaPattern(preset, options, composition)
+  const shapes = patternShapes(styleTramaPattern(source, { theme, monochrome, color, core }))
+  const frame = compositionViewBox(shapes, { padding: 8 })
+  const name = label?.trim()
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox={frame.join(' ')} width={size}
+      height={size === undefined ? undefined : size * frame[3] / frame[2]} className={className}
+      role={name ? 'img' : undefined} aria-label={name || undefined}
+      aria-hidden={name ? undefined : true} focusable="false">
+      {shapes.map(({ points, color: fill }, index) => (
+        <polygon key={index} fill={fill} points={points.map(([x, y]) => `${x},${y}`).join(' ')} />
+      ))}
+    </svg>
   )
 }
