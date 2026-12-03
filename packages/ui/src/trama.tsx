@@ -91,3 +91,6 @@ export function TramaPattern({
     </svg>
   )
 }
+
+export { TramaMagneticSurface } from './trama/magnetic/surface.js'
+export type { MagneticStorage, TramaMagneticSurfaceProps } from './trama/magnetic/surface.js'

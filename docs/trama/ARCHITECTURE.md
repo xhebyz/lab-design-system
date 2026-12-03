@@ -15,7 +15,7 @@
 
 ## Integración y límites
 
-Propongo entradas aditivas `@seba-araos/brand/trama` para geometría y SVG, `@seba-araos/tokens/trama` y `@seba-araos/tokens/trama.css` para los valores específicos, y `@seba-araos/ui/trama` para React. Los estilos de la interfaz tendrán una entrada CSS optativa si son necesarios. Las aplicaciones cargarán esas entradas igual que cualquier consumidor. Studio y las demostraciones de la superficie vivirán en Storybook. La lógica pura de nodos y conexiones podrá compartirse junto al motor de identidad, mientras el componente reutilizable y su acceso por teclado se expondrán desde UI.
+TRAMA usa entradas aditivas `@seba-araos/brand/trama` para geometría y SVG, `@seba-araos/tokens/trama` y `@seba-araos/tokens/trama.css` para valores y roles, y `@seba-araos/ui/trama` para React. Los estilos de interfaz se activan con `@seba-araos/ui/trama.css`. Studio y las demostraciones de [Magnetic](MAGNETIC.md) viven en Storybook. El modelo, posicionamiento, rutas y SVG de Magnetic son funciones puras de brand; UI aporta interacción, controles HTML y persistencia opcional.
 
 El orden de construcción propuesto es tokens, brand, UI y Storybook. Cada capa importa únicamente de capas anteriores. El motor de brand podrá recibir colores por parámetro e importar valores por defecto de tokens. Los consumidores del motor podrán generar SVG en Node sin navegador ni React. Los exports de TRAMA se incorporarán cuando cada contrato esté verificado.
 
@@ -24,20 +24,15 @@ packages/
   tokens/src/trama.ts                 # roles cromáticos y constantes de presentación
   tokens/trama.css                    # alcance y variantes explícitos
   brand/src/trama/
-    index.ts                          # API de motor
+    public.ts                         # API pública del motor
     geometry.ts                       # vectores, matrices, límites y retícula
     symbols.ts                        # contorno canónico con incisiones y núcleo
-    composition.ts                    # reglas, colocación, colisiones y viewBox
+    composition.ts                    # colocación, serialización y viewBox
     presets.ts                        # identidades como datos
     patterns.ts                       # repetición y transformaciones por celda
-    serialization.ts                  # JSON validado y representación SVG
-    magnetic.ts                       # futuro modelo de nodos y conexiones
-  ui/src/trama/
-    index.ts                          # componentes y tipos públicos
-    symbol.tsx
-    pattern.tsx
-    identity.tsx
-    magnetic-surface.tsx              # fase 05, SVG y controles HTML
+    magnetic/                         # modelo, geometría y SVG de nodos y conexiones
+  ui/src/trama.tsx                    # componentes y tipos públicos
+  ui/src/trama/magnetic/              # superficie SVG y controles HTML reutilizables
 apps/storybook/src/trama/              # historias, Studio y pruebas visuales
 tests/trama*.test.mjs                  # contratos y motor puro
 tests/trama*.spec.ts                   # integración y accesibilidad

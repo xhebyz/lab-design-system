@@ -8,6 +8,7 @@
 | [Geometría](GEOMETRY.md) | SVG canónico, medidas, motor y lámina de revisión |
 | [Identidades](IDENTITIES.md) | Presets, escalas, API pública, SVG y consumo local |
 | [Diseño](DESIGN.md) | Principios, paletas, patrones, Studio y aplicaciones editoriales |
+| [Magnetic](MAGNETIC.md) | API, presentación, editor, persistencia y consumo local |
 | [Referencias](REFERENCES.md) | Fuentes, atribuciones verificadas y alcance de las interpretaciones |
 | [Roadmap](ROADMAP.md) | Fases, dependencias y criterios de cierre |
 | [ADR 001](adr/001-superficie-magnetica.md) | Evaluación preliminar de tecnologías para la superficie |

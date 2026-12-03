@@ -1,8 +1,8 @@
 # ADR 001 · Representación de Magnetic Surface
 
-**Estado:** propuesta en Fase 00, sujeta a prueba en Fase 05.
+**Estado:** adoptada para Magnetic. Revisión manual de tecnología asistiva y tacto físico pendiente.
 
-La superficie inicial edita posiciones de nodos predefinidos y recalcula conexiones ortogonales. El modelo en unidades de retícula debe tener la misma semántica en React, JSON y SVG. La interacción debe ser posible con puntero, táctil y teclado.
+La superficie edita posiciones y relaciones y recalcula conexiones rectas u ortogonales. El modelo en unidades de retícula debe tener la misma semántica en React, JSON y SVG. La interacción debe ser posible con puntero, táctil y teclado.
 
 | Alternativa | Tamaño y rendimiento | Accesibilidad y táctil | Geometría y mantenimiento |
 | --- | --- | --- | --- |
@@ -11,6 +11,6 @@ La superficie inicial edita posiciones de nodos predefinidos y recalcula conexio
 | dnd-kit | Añade una capa de arrastre y sensores; tamaño sin medir. | Sensores para puntero, táctil y teclado. Requiere describir la relación entre movimiento y conexiones. | Conserva la geometría del renderizador propio. Retícula, aristas y exportación siguen a cargo de TRAMA. |
 | Capacidades actuales de LAB | Infraestructura de build, pruebas y componentes ya disponibles. | Botones, foco y regiones reutilizables. | No hay un editor de grafos existente; el panel podrá reutilizar los controles LAB sobre SVG. |
 
-Prototipar **SVG nativo con controles HTML**. El SVG mostrará formas y conexiones. Los controles accesibles representarán la selección y permitirán mover una figura por pasos, además del arrastre; los cambios de posición se anunciarán con moderación. La retícula, el clamping y las rutas serán funciones puras. Persistir un modelo JSON validado y versionado por superficie. Ante almacenamiento no disponible o inválido, iniciar desde un preset y permitir exportación explícita.
+Adoptar **SVG nativo con controles HTML**. El SVG dibuja formas y conexiones; las listas y el editor proporcionan el equivalente accesible. Las zonas de agarre HTML restringen la captura táctil a las piezas y el resto de la superficie conserva el desplazamiento normal. El motor puro calcula retícula, límites y rutas. La persistencia del modelo JSON es optativa y la exportación es explícita. Consulta [Magnetic](../MAGNETIC.md) para contratos y mediciones.
 
 Reevaluar si las pruebas muestran problemas de captura táctil, mantenimiento, rendimiento o accesibilidad en el tamaño esperado, o si la siguiente fase necesita edición de aristas, zoom o desplazamiento complejo. Comparar tiempo de interacción y delta comprimido del bundle del mismo prototipo. La decisión final exige teclado, táctil y lector de pantalla. [Accesibilidad de React Flow](https://reactflow.dev/learn/advanced-use/accessibility), [Sensores de dnd-kit](https://dndkit.com/react/guides/sensors/).

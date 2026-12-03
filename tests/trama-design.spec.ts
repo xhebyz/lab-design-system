@@ -4,7 +4,7 @@ import { expect, test } from '@playwright/test'
 import type { Page, TestInfo } from '@playwright/test'
 
 async function open(page: Page, id: string) {
-  await page.goto(`http://127.0.0.1:6007/iframe.html?id=trama-design--${id}&viewMode=story`)
+  await page.goto(`http://127.0.0.1:6007/iframe.html?id=trama-design--${id}&viewMode=story&globals=a11y.manual:!true`)
   await expect(page.locator('.trama-gallery')).toBeVisible()
 }
 

@@ -8,7 +8,7 @@ const health = 'lab-salud-territorial'
 const themes = ['light', 'dark'] as const
 
 async function openStory(page: Page, id: string, theme = 'light') {
-  await page.goto(`${storybook}/iframe.html?id=${id}&viewMode=story&globals=theme:${theme}`)
+  await page.goto(`${storybook}/iframe.html?id=${id}&viewMode=story&globals=theme:${theme};a11y.manual:!true`)
   await expect(page.locator('.lab-preview')).toHaveAttribute('data-theme', theme)
 }
 

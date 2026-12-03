@@ -4,7 +4,7 @@ import { expect, test } from '@playwright/test'
 import type { Page } from '@playwright/test'
 
 async function openIdentityStory(page: Page, story: string) {
-  await page.goto(`http://127.0.0.1:6007/iframe.html?id=trama-identities--${story}&viewMode=story`)
+  await page.goto(`http://127.0.0.1:6007/iframe.html?id=trama-identities--${story}&viewMode=story&globals=a11y.manual:!true`)
   await expect(page.locator('.trama-gallery')).toBeVisible()
 }
 

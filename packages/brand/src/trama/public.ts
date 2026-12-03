@@ -11,3 +11,5 @@ export {
   serializePattern, styleTramaPattern, tramaPatternPresets, validatePattern,
 } from './patterns.js'
 export type { TramaPatternComposition, TramaPatternOptions, TramaPatternPreset } from './patterns.js'
+
+export * from './magnetic/index.js'
