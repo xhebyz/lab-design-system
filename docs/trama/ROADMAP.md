@@ -5,7 +5,7 @@ Cada fase termina con una revisión de criterios y evidencias. La Fase 01 comien
 | Fase | Estado y dependencia | Entrega y evidencia de cierre |
 | --- | --- | --- |
 | 00 · Auditoría | Completada | Estructura, contratos, fuentes verificadas y ADR preliminar. Línea base: `pnpm check` y 55 pruebas en Chromium correctas. |
-| 01 · Geometría | Aprobada. Rama local preparada; pendiente la imagen definitiva. | Registrar origen y revisión del recurso. Vectorizar módulo, incisiones y núcleo. Documentar retícula y pivote. Superponer raster y SVG y revisar simetría, contornos, límites, separación y transformaciones con pruebas unitarias. |
+| 01 · Geometría | En revisión. Comparación con el original documentada; pendiente aprobación visual. | Registrar origen y revisión del recurso. Vectorizar módulo, incisiones y núcleo. Documentar retícula y pivote. Superponer raster y SVG y revisar simetría, contornos, límites, separación y transformaciones con pruebas unitarias. |
 | 02 · Identidades | Pendiente de la geometría aprobada | Siete presets distinguibles por forma, componentes React, modos claro/oscuro/monocromo y exportación SVG. Verificar SSR, IDs, 16–256 px y ausencia de recortes o colisiones. |
 | 03 · Patrones | Pendiente del motor y presets | Repetición axial, bidimensional y radial, reflexión/rotación alternada, desfase, espaciado y paleta. Verificar patrones mixtos, continuidad, límites y SVG independiente. |
 | 04 · Studio | Pendiente del contrato serializable | Constructor de Storybook con presets, posición/orientación, módulo y núcleo, retícula, fondo y tamaños. Validar cambios en vivo, restablecimiento, copia de API, SVG y round-trip JSON tanto con teclado como con puntero. |
