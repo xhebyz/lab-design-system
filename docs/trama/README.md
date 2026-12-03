@@ -6,6 +6,7 @@
 | --- | --- |
 | [Arquitectura](ARCHITECTURE.md) | Línea base técnica, límites de paquetes, distribución y plan de pruebas |
 | [Geometría](GEOMETRY.md) | SVG canónico, medidas, motor y lámina de revisión |
+| [Identidades](IDENTITIES.md) | Presets, escalas, API pública, SVG y consumo local |
 | [Diseño](DESIGN.md) | Principios, paletas, gramática y criterios de revisión del isotipo |
 | [Referencias](REFERENCES.md) | Fuentes, atribuciones verificadas y alcance de las interpretaciones |
 | [Roadmap](ROADMAP.md) | Fases, dependencias y criterios de cierre |

@@ -50,13 +50,13 @@ test('transforms preserve order and separation follows each module axis', () => 
 
 test('the SVG is deterministic and fits transformed variants without clipping', () => {
   const matrix = candidateMatrix()
-  const svg = renderCompositionSvg(matrix, { canonicalFrame: true })
-  assert.equal(svg, renderCompositionSvg(importComposition(serializeComposition(matrix)), { canonicalFrame: true }))
+  const svg = renderCompositionSvg(matrix, { frame: 'canonical' })
+  assert.equal(svg, renderCompositionSvg(importComposition(serializeComposition(matrix)), { frame: 'canonical' }))
   assert.ok(svg.includes(`viewBox="${candidateViewBox.join(' ')}"`))
   assert.equal((svg.match(/<polygon/g) ?? []).length, 5)
   assert.doesNotMatch(svg, /<image|\bid=/)
   const large = { ...matrix, rotation: 45, modules: matrix.modules.map((m) => ({ ...m, offset: 240 })) }
-  assert.throws(() => renderCompositionSvg(large, { canonicalFrame: true }), RangeError)
+  assert.throws(() => renderCompositionSvg(large, { frame: 'canonical' }), RangeError)
   const polygons = compositionShapes(large).map(({ points }) => points)
   const [x, y, width, height] = normalizeViewBox(bounds(polygons), 16)
   assert.ok(renderCompositionSvg(large, { padding: 16 }).includes(`viewBox="${x} ${y} ${width} ${height}"`))
@@ -106,4 +106,24 @@ test('the candidate modules and core have disjoint contours and interiors', () =
       assert.ok(!contains(points, other.points[0]) && !contains(other.points, points[0]))
     }
   }
+})
+
+test('the seven public presets fit the common frame and have no unintended contour overlap', async () => {
+  const { getTramaPreset, tramaPresets, compositionBounds } = await import('@seba-araos/brand/trama')
+  const signatures = new Set()
+  for (const name of tramaPresets) {
+    const preset = getTramaPreset(name)
+    const shapes = compositionShapes(preset)
+    signatures.add(JSON.stringify(shapes.map(({ points }) => points)))
+    assert.doesNotThrow(() => renderCompositionSvg(preset, { frame: 'common' }))
+    assert.deepEqual(compositionBounds(preset), bounds(shapes.map(({ points }) => points)))
+    for (const [index, { points }] of shapes.entries()) {
+      for (const other of shapes.slice(index + 1)) {
+        assert.ok(!edges(points).some((line) => edges(other.points).some((edge) => intersects(line, edge))), name)
+        assert.ok(!contains(points, other.points[0]) && !contains(other.points, points[0]), name)
+      }
+    }
+  }
+  assert.equal(signatures.size, 7)
+  assert.deepEqual(getTramaPreset('personal'), candidateMatrix())
 })

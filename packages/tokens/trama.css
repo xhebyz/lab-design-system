@@ -1,0 +1,21 @@
+[data-trama-theme='dark'] {
+  --trama-background: #131820;
+  --trama-surface: #222A35;
+  --trama-ink: #F5F7FA;
+  --trama-link: #88AAF7;
+  --trama-operation: #B39BEA;
+  --trama-accent: #C7F36B;
+  --trama-focus: #C7F36B;
+  --trama-on-accent: #131820;
+}
+
+[data-trama-theme='light'] {
+  --trama-background: #FFFFFF;
+  --trama-surface: #F2F2F2;
+  --trama-ink: #131820;
+  --trama-link: #294D9F;
+  --trama-operation: #594087;
+  --trama-accent: #385214;
+  --trama-focus: #294D9F;
+  --trama-on-accent: #FFFFFF;
+}

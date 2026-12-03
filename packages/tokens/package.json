@@ -6,7 +6,8 @@
     "dist",
     "styles.css",
     "tailwind.css",
-    "tokens.json"
+    "tokens.json",
+    "trama.css"
   ],
   "exports": {
     ".": {
@@ -15,7 +16,12 @@
     },
     "./styles.css": "./styles.css",
     "./tailwind.css": "./tailwind.css",
-    "./tokens.json": "./tokens.json"
+    "./tokens.json": "./tokens.json",
+    "./trama": {
+      "types": "./dist/trama.d.ts",
+      "import": "./dist/trama.js"
+    },
+    "./trama.css": "./trama.css"
   },
   "sideEffects": [
     "**/*.css"

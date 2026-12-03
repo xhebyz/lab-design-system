@@ -1,3 +1,4 @@
+import { tramaColors } from '@seba-araos/tokens/trama'
 import { bounds, normalizeViewBox, transformPolygon } from './geometry.js'
 import type { Point, Polygon, ViewBox } from './geometry.js'
 import { candidateViewBox, fundamentalModule, squareCore } from './symbols.js'
@@ -32,9 +33,9 @@ export function candidateMatrix(): TramaComposition {
     schemaVersion: 1,
     modules: [0, 90, 180, 270].map((rotation) => ({
       id: `module-${rotation}`, rotation, offset: 0, scale: 1, translate: [0, 0],
-      reflectX: false, reflectY: false, color: '#F5F7FA',
+      reflectX: false, reflectY: false, color: tramaColors.foreground,
     })),
-    core: { visible: true, size: 72, color: '#C7F36B', rotation: 0 },
+    core: { visible: true, size: 72, color: tramaColors.core, rotation: 0 },
     rotation: 0,
   }
 }
@@ -126,22 +127,36 @@ function svgPolygon({ points, color }: TramaShape) {
   return `  <polygon fill="${color}" points="${vertices}"/>`
 }
 
+export type TramaFrame = 'fit' | 'canonical' | 'common'
+
+export interface TramaExportOptions {
+  padding?: number
+  frame?: TramaFrame
+}
+
+export function compositionBounds(composition: TramaComposition): ViewBox {
+  return bounds(compositionShapes(composition).map(({ points }) => points))
+}
+
+export function compositionViewBox(
+  shapes: readonly TramaShape[], { padding = 0, frame = 'fit' }: TramaExportOptions = {},
+): ViewBox {
+  const box = normalizeViewBox(bounds(shapes.map(({ points }) => points)), padding)
+  if (frame === 'fit') return box
+  const viewBox: ViewBox = frame === 'canonical' ? candidateViewBox : [-400, -400, 800, 800]
+  const [x, y, width, height] = box
+  const [left, top, frameWidth, frameHeight] = viewBox
+  if (x < left || y < top || x + width > left + frameWidth || y + height > top + frameHeight) {
+    throw new RangeError(`TRAMA composition exceeds the ${frame} frame`)
+  }
+  return viewBox
+}
+
 export function renderCompositionSvg(
   composition: TramaComposition,
-  { padding = 0, canonicalFrame = false }: { padding?: number; canonicalFrame?: boolean } = {},
+  options: TramaExportOptions = {},
 ): string {
   const shapes = compositionShapes(composition)
-  const box = normalizeViewBox(bounds(shapes.map(({ points }) => points)), padding)
-  let viewBox: ViewBox = box
-
-  if (canonicalFrame) {
-    const [x, y, width, height] = box
-    const [left, top, frameWidth, frameHeight] = candidateViewBox
-    if (x < left || y < top || x + width > left + frameWidth || y + height > top + frameHeight) {
-      throw new RangeError('TRAMA composition exceeds the canonical frame')
-    }
-    viewBox = candidateViewBox
-  }
-
+  const viewBox = compositionViewBox(shapes, options)
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewBox.join(' ')}">\n${shapes.map(svgPolygon).join('\n')}\n</svg>\n`
 }

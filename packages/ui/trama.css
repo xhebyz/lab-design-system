@@ -1,0 +1,27 @@
+.trama-identity {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1rem;
+  color: var(--trama-ink, currentColor);
+}
+
+.trama-identity > svg {
+  flex: none;
+  max-inline-size: 100%;
+}
+
+.trama-identity__name,
+.trama-identity__subtitle {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.trama-identity__name {
+  font: 700 1.5rem/1.1 var(--lab-font-heading, system-ui);
+}
+
+.trama-identity__subtitle {
+  margin-block-start: .25rem;
+  font: 500 .8rem/1.4 var(--lab-font-mono, monospace);
+}

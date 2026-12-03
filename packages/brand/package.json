@@ -19,7 +19,11 @@
     "./fonts.css": "./fonts.css",
     "./lab-mark.svg": "./lab-mark.svg",
     "./sala-cuna/favicon.svg": "./sala-cuna/favicon.svg",
-    "./sala-cuna/social.png": "./sala-cuna/social.png"
+    "./sala-cuna/social.png": "./sala-cuna/social.png",
+    "./trama": {
+      "types": "./dist/trama/public.d.ts",
+      "import": "./dist/trama/public.js"
+    }
   },
   "sideEffects": [
     "**/*.css"
@@ -35,6 +39,7 @@
   "dependencies": {
     "@fontsource-variable/inter": "^5.2.0",
     "@fontsource-variable/space-grotesk": "^5.2.0",
-    "@fontsource-variable/jetbrains-mono": "^5.2.0"
+    "@fontsource-variable/jetbrains-mono": "^5.2.0",
+    "@seba-araos/tokens": "workspace:^"
   }
 }
