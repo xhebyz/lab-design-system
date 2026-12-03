@@ -5,12 +5,12 @@
 | Documento | Contenido |
 | --- | --- |
 | [Arquitectura](ARCHITECTURE.md) | Línea base técnica, límites de paquetes, distribución y plan de pruebas |
-| [Geometría](GEOMETRY.md) | SVG candidato, medidas, motor interno y lámina de revisión |
+| [Geometría](GEOMETRY.md) | SVG canónico, medidas, motor y lámina de revisión |
 | [Diseño](DESIGN.md) | Principios, paletas, gramática y criterios de revisión del isotipo |
 | [Referencias](REFERENCES.md) | Fuentes, atribuciones verificadas y alcance de las interpretaciones |
 | [Roadmap](ROADMAP.md) | Fases, dependencias y criterios de cierre |
 | [ADR 001](adr/001-superficie-magnetica.md) | Evaluación preliminar de tecnologías para la superficie |
 
-La Fase 00 y su arquitectura están aprobadas. El [SVG candidato](reference/trama-personal.svg) fue recibido. La [captura original aprobada](reference/trama-original.png) está disponible y la comparación de fidelidad espera aprobación visual. El SVG de cuatro celdas de LAB pertenece a la identidad existente.
+La Fase 00 y su arquitectura están aprobadas. El [SVG candidato](reference/trama-personal.svg) fue aprobado como geometría canónica. La [captura original aprobada](reference/trama-original.png) y la comparación quedan archivadas. El SVG de cuatro celdas de LAB pertenece a la identidad existente.
 
 La rama local `feat/trama-identity-system` parte de `7085821`, el commit de `main` usado para la línea base. La búsqueda de `AGENTS.md` en los ancestros inspeccionables y en el árbol del proyecto no encontró archivos aplicables.
