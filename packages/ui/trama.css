@@ -1,0 +1,176 @@
+.trama-identity {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1rem;
+  color: var(--trama-ink, currentColor);
+}
+
+.trama-identity > svg {
+  flex: none;
+  max-inline-size: 100%;
+}
+
+.trama-identity__name,
+.trama-identity__subtitle {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.trama-identity__name {
+  font: 700 1.5rem/1.1 var(--lab-font-heading, system-ui);
+}
+
+.trama-identity__subtitle {
+  margin-block-start: .25rem;
+  font: 500 .8rem/1.4 var(--lab-font-mono, monospace);
+}
+
+.trama-magnetic {
+  --magnetic-line: var(--trama-link, #88aaf7);
+  --magnetic-ink: var(--trama-ink, #f5f7fa);
+  --magnetic-surface: var(--trama-surface, #222a35);
+  box-sizing: border-box;
+  min-inline-size: 0;
+  color: var(--magnetic-ink);
+  background: var(--trama-background, #131820);
+  font: 400 1rem/1.55 var(--lab-font-body, system-ui);
+  padding: clamp(.75rem, 2.5vw, 1.5rem);
+}
+
+.trama-magnetic[data-trama-theme='dark'] { color-scheme: dark; }
+.trama-magnetic[data-trama-theme='light'] { color-scheme: light; }
+
+.trama-magnetic h2, .trama-magnetic h3 {
+  margin: 0;
+  font-family: var(--lab-font-heading, system-ui);
+  line-height: 1.15;
+}
+
+.trama-magnetic h2 { font-size: clamp(1.45rem, 4vw, 2.5rem); }
+.trama-magnetic h3 { font-size: 1.05rem; }
+.trama-magnetic p { margin-block: .55rem; overflow-wrap: anywhere; }
+
+.trama-magnetic__header,
+.trama-magnetic__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .4rem .75rem;
+}
+
+.trama-magnetic__header { justify-content: space-between; gap: 1rem; padding-block-end: 1rem; }
+
+.trama-magnetic__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(12rem, 1fr);
+  gap: 1rem;
+  border-block: 1px solid var(--magnetic-line);
+}
+
+.trama-magnetic__canvas { min-inline-size: 0; overflow: auto; }
+.trama-magnetic__stage { position: relative; overflow: hidden; }
+.trama-magnetic__svg { display: block; width: 100%; height: auto; }
+.trama-magnetic__hits { position: absolute; inset: 0; pointer-events: none; }
+.trama-magnetic__hits > div { position: absolute; pointer-events: auto; touch-action: none; cursor: grab; }
+.trama-magnetic__stage:has([data-dragging='true']) .trama-magnetic__hits > div { cursor: grabbing; }
+.trama-magnetic__grid {
+  fill: none;
+  stroke: var(--magnetic-line);
+  opacity: .2;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.trama-magnetic__selection {
+  fill: none;
+  stroke: var(--trama-focus, #c7f36b);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.trama-magnetic__caption {
+  text-anchor: middle;
+  font: 600 13px var(--lab-font-mono, monospace);
+  fill: var(--magnetic-ink);
+  stroke: var(--trama-background, #131820);
+  stroke-width: 4px;
+  paint-order: stroke;
+  pointer-events: none;
+}
+
+.trama-magnetic__edge, .trama-magnetic__piece { cursor: pointer; }
+.trama-magnetic__piece[data-movable='true'] { cursor: grab; touch-action: none; }
+.trama-magnetic__piece[data-dragging='true'] { cursor: grabbing; }
+
+.trama-magnetic__panel {
+  min-inline-size: 0;
+  padding-block: 1rem;
+  font-size: .89rem;
+}
+
+.trama-magnetic__panel > :is(button, a) { margin: .25rem .4rem .25rem 0; }
+.trama-magnetic__panel a { color: var(--magnetic-line); text-underline-offset: .2em; }
+.trama-magnetic__panel [role='alert'] { color: var(--trama-operation, #b39bea); font-weight: 650; }
+
+.trama-magnetic__inventory {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  padding-block: 1rem;
+}
+
+.trama-magnetic__inventory ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  gap: .35rem;
+  padding-inline-start: 0;
+  margin-block: .6rem;
+  list-style: none;
+}
+
+.trama-magnetic__inventory button { width: 100%; text-align: start; }
+.trama-magnetic__hint, .trama-magnetic__status { font-size: .8rem; }
+.trama-magnetic__status:empty { margin: 0; }
+
+.trama-magnetic :is(button, input:not([type='checkbox']), select, textarea) {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  min-block-size: 2.5rem;
+  border: 1px solid var(--magnetic-line);
+  background: var(--magnetic-surface);
+  color: var(--magnetic-ink);
+  padding: .4rem .65rem;
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+
+.trama-magnetic button:enabled, .trama-magnetic summary { cursor: pointer; }
+.trama-magnetic button:disabled { opacity: .65; }
+.trama-magnetic button[aria-pressed='true'] { font-weight: 700; border-color: var(--trama-focus, #c7f36b); }
+.trama-magnetic input[type='checkbox'] { accent-color: var(--trama-accent, #c7f36b); }
+.trama-magnetic :is(a, button, input, select, summary, textarea):focus-visible { outline: 2px solid var(--trama-focus, #c7f36b); outline-offset: 2px; }
+
+.trama-magnetic__toggle { display: inline-flex; align-items: center; min-block-size: 2.5rem; gap: .35rem; font-size: .85rem; }
+.trama-magnetic__editor, .trama-magnetic__files { margin-block-start: .85rem; }
+.trama-magnetic details { border-block-start: 1px solid var(--magnetic-line); padding-block-start: .55rem; }
+.trama-magnetic summary { padding-block-end: .5rem; font-weight: 650; }
+.trama-magnetic__editor details { margin-block-start: .85rem; }
+.trama-magnetic__form { display: grid; gap: .55rem; margin-block-start: .5rem; }
+.trama-magnetic__form label:not(.trama-magnetic__toggle) { display: grid; gap: .2rem; min-inline-size: 0; }
+.trama-magnetic__fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .trama-magnetic__piece:not([data-dragging='true']) .trama-magnetic__selection { animation: trama-magnetic-select 140ms ease-out; }
+}
+@keyframes trama-magnetic-select { from { opacity: .35; } to { opacity: 1; } }
+
+@media (max-width: 48rem) {
+  .trama-magnetic__layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .trama-magnetic__panel { border-block-start: 1px solid var(--magnetic-line); }
+  .trama-magnetic[data-small-screen='scroll'] .trama-magnetic__stage { min-inline-size: 600px; }
+  .trama-magnetic[data-small-screen='text'] .trama-magnetic__canvas { display: none; }
+}

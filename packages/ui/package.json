@@ -1,11 +1,12 @@
 {
   "name": "@seba-araos/ui",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "type": "module",
   "files": [
     "dist",
     "styles.css",
-    "math.css"
+    "math.css",
+    "trama.css"
   ],
   "exports": {
     ".": {
@@ -13,7 +14,12 @@
       "import": "./dist/index.js"
     },
     "./styles.css": "./styles.css",
-    "./math.css": "./math.css"
+    "./math.css": "./math.css",
+    "./trama": {
+      "types": "./dist/trama.d.ts",
+      "import": "./dist/trama.js"
+    },
+    "./trama.css": "./trama.css"
   },
   "sideEffects": [
     "**/*.css"
@@ -29,7 +35,8 @@
   "dependencies": {
     "@radix-ui/react-slot": "^1.2.4",
     "@seba-araos/tokens": "workspace:^",
-    "katex": "^0.16.47"
+    "katex": "^0.16.47",
+    "@seba-araos/brand": "workspace:^"
   },
   "peerDependencies": {
     "react": "^18.0.0 || ^19.0.0"

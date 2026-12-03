@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-360 -360 720 720" role="img" aria-labelledby="title desc">
+  <title id="title">TRAMA — Personal</title>
+  <desc id="desc">Cuatro módulos escalonados convergen hacia un núcleo cuadrado lima.</desc>
+  <defs><path id="trama-module" d="M-56 -322 H56 V-256 H124 V-189 H62 V-154 H103 V-145 L20 -63 H15 V-249 H-15 V-63 H-20 L-103 -145 V-154 H-62 V-189 H-124 V-256 H-56 Z"/></defs>
+  
+  <g fill="#F5F7FA">
+    <use href="#trama-module"/>
+    <use href="#trama-module" transform="rotate(90)"/>
+    <use href="#trama-module" transform="rotate(180)"/>
+    <use href="#trama-module" transform="rotate(270)"/>
+  </g>
+  <rect x="-36" y="-36" width="72" height="72" fill="#C7F36B"/>
+</svg>

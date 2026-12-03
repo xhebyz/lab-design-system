@@ -20,7 +20,7 @@ const stories = [
 ] as const
 
 async function openStory(page: Page, id: string, theme = 'light') {
-  await page.goto(`${storybook}/iframe.html?id=${id}&viewMode=story&globals=theme:${theme}`)
+  await page.goto(`${storybook}/iframe.html?id=${id}&viewMode=story&globals=theme:${theme};a11y.manual:!true`)
   await expect(page.locator('.lab-preview')).toHaveAttribute('data-theme', theme)
   await expect(page.getByText(/datos ficticios · ilustración sanitaria/i)).toBeVisible()
 }

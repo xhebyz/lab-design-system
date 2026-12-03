@@ -1,12 +1,13 @@
 {
   "name": "@seba-araos/tokens",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "files": [
     "dist",
     "styles.css",
     "tailwind.css",
-    "tokens.json"
+    "tokens.json",
+    "trama.css"
   ],
   "exports": {
     ".": {
@@ -15,7 +16,12 @@
     },
     "./styles.css": "./styles.css",
     "./tailwind.css": "./tailwind.css",
-    "./tokens.json": "./tokens.json"
+    "./tokens.json": "./tokens.json",
+    "./trama": {
+      "types": "./dist/trama.d.ts",
+      "import": "./dist/trama.js"
+    },
+    "./trama.css": "./trama.css"
   },
   "sideEffects": [
     "**/*.css"
