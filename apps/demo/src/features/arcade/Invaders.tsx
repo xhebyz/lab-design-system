@@ -181,7 +181,7 @@ export default function Invaders({
                 </button>
 
                 <button {...control(' ')} aria-label="Disparar">
-                    FIRE
+                    DISPARAR
                 </button>
 
                 <button {...control('ArrowRight')} aria-label="Derecha">

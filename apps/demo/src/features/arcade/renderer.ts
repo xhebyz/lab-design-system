@@ -158,7 +158,7 @@ function drawHUD(
     ctx.textAlign = 'left'
 
     ctx.fillText(
-        `SCORE / ${String(game.score).padStart(6, '0')}`,
+        `PUNTAJE / ${String(game.score).padStart(6, '0')}`,
         16,
         24,
     )
@@ -167,14 +167,14 @@ function drawHUD(
     ctx.textAlign = 'center'
 
     ctx.fillText(
-        `LEVEL / ${String(game.level).padStart(2, '0')}`,
+        `NIVEL / ${String(game.level).padStart(2, '0')}`,
         WIDTH / 2,
         24,
     )
 
     // Vidas
     ctx.textAlign = 'right'
-    ctx.fillText('LIVES', WIDTH - 65, 24)
+    ctx.fillText('VIDAS', WIDTH - 65, 24)
 
     for (let i = 0; i < 3; i++) {
         ctx.fillStyle =
