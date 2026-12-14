@@ -120,19 +120,18 @@ export default function Invaders({
         }
     }, [mode])
 
-    function control(key: string) {
-        return {
-            onPointerDown: (
-                event: React.PointerEvent<HTMLButtonElement>
-            ) => {
-                event.currentTarget.setPointerCapture(event.pointerId)
-                keys.current.add(key)
-            },
-            onPointerUp: () => keys.current.delete(key),
-            onPointerCancel: () => keys.current.delete(key),
-            onLostPointerCapture: () => keys.current.delete(key),
+        function handleControlDown(
+            event: React.PointerEvent<HTMLButtonElement>,
+            key: string,
+        ) {
+            event.preventDefault()
+            event.currentTarget.setPointerCapture(event.pointerId)
+            keys.current.add(key)
         }
-    }
+
+        function handleControlUp(key: string) {
+            keys.current.delete(key)
+        }
 
     return (
         <dialog
@@ -176,15 +175,22 @@ export default function Invaders({
             />
 
             <div className="arcade-controls">
-                <button {...control('ArrowLeft')} aria-label="Izquierda">
-                    ←
-                </button>
-
-                <button {...control(' ')} aria-label="Disparar">
-                    DISPARAR
-                </button>
-
-                <button {...control('ArrowRight')} aria-label="Derecha">
+                <button
+                    type="button"
+                    aria-label="Derecha"
+                    onPointerDown={event =>
+                        handleControlDown(event, 'ArrowRight')
+                    }
+                    onPointerUp={() =>
+                        handleControlUp('ArrowRight')
+                    }
+                    onPointerCancel={() =>
+                        handleControlUp('ArrowRight')
+                    }
+                    onLostPointerCapture={() =>
+                        handleControlUp('ArrowRight')
+                    }
+                >
                     →
                 </button>
             </div>

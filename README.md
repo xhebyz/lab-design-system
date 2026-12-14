@@ -58,3 +58,22 @@ Este archivo documenta la identidad y los patrones encontrados en Sala Cuna Abie
 - Para probar los colores propuestos, añade `data-brand="lab"` al contenedor y asigna sus variables `--lab-*` a los estilos de tu prototipo. La propuesta no modifica los alias originales.
 
 El maestro de LAB no figura en las fuentes auditadas. `assets/favicon.svg` es el favicon de Sala Cuna y su etiqueta de procedencia permanece en el inventario. El material se empaquetó a partir de una lista seleccionada de archivos públicos del proyecto y de los documentos de esta extracción.
+
+## LAB Experiments
+
+LAB Experiments es un espacio de investigación y exploración de las capacidades gráficas, geométricas e interactivas del sistema de diseño.
+
+### EXP.001 — TRAMA Invaders
+
+Videojuego experimental inspirado en los arcades clásicos, construido utilizando los módulos geométricos originales de TRAMA Core.
+
+La experiencia explora la aplicación de una identidad visual modular en entornos dinámicos, mediante renderizado vectorial, movimiento, interacción y transformaciones geométricas.
+
+- TypeScript y Canvas 2D.
+- Geometrías canónicas de TRAMA Core.
+- Temas claro y oscuro.
+- Renderizado HiDPI.
+- Controles de teclado y táctiles.
+- Documentación interactiva en Storybook.
+
+Estado: Experimental · v0.1.0.
