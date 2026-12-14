@@ -175,24 +175,23 @@ export default function Invaders({
             />
 
             <div className="arcade-controls">
-                <button
-                    type="button"
-                    aria-label="Derecha"
-                    onPointerDown={event =>
-                        handleControlDown(event, 'ArrowRight')
-                    }
-                    onPointerUp={() =>
-                        handleControlUp('ArrowRight')
-                    }
-                    onPointerCancel={() =>
-                        handleControlUp('ArrowRight')
-                    }
-                    onLostPointerCapture={() =>
-                        handleControlUp('ArrowRight')
-                    }
-                >
-                    →
-                </button>
+                {([
+                    ['ArrowLeft', 'Izquierda', '←'],
+                    [' ', 'Disparar', 'FIRE'],
+                    ['ArrowRight', 'Derecha', '→'],
+                ] as const).map(([key, label, icon]) => (
+                    <button
+                        key={key}
+                        type="button"
+                        aria-label={label}
+                        onPointerDown={event => handleControlDown(event, key)}
+                        onPointerUp={() => handleControlUp(key)}
+                        onPointerCancel={() => handleControlUp(key)}
+                        onLostPointerCapture={() => handleControlUp(key)}
+                    >
+                        {icon}
+                    </button>
+                ))}
             </div>
 
             <div className="arcade-actions">
